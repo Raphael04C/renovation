@@ -256,11 +256,24 @@ input[type=text],textarea{display:block;width:100%;min-height:52px;padding:12px 
 textarea{min-height:92px;resize:vertical}
 input[type=text]:hover,textarea:hover{border-color:var(--email)}
 ::placeholder{color:#6d775f;opacity:1}
+[aria-invalid=true]{border-color:#9a2b17!important}
+.champs>.erreur{margin-top:-10px;font-size:16px;font-weight:500;color:#9a2b17}
+.piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.panneau[data-mode=feuille] .part{grid-column:1/-1}
 .envoi-bloc{grid-area:e;align-self:end}
 .envoi{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
 .relais{max-width:34em;margin-bottom:16px;padding-left:14px;border-left:3px solid var(--anis)}
+.petit{max-width:34em;margin-top:6px;font-size:15px;line-height:1.55;color:var(--gris)}
+.petit .lien{padding:4px 0;font-size:15px}
+.bouton:disabled{opacity:.65;cursor:default}
+.fini{grid-area:s;display:none;flex-wrap:wrap;align-items:center;gap:12px 22px}
+.panneau[data-etat=envoye]{grid-template:"t b" auto "t s" 1fr/minmax(0,1fr) minmax(0,1.08fr)}
+.panneau[data-etat=envoye]>:is(.champs,.envoi-bloc),.panneau[data-etat=envoye] :is(.direct,.gages){display:none}
+.panneau[data-etat=envoye]>.fini{display:flex;align-self:start}
+#t-devis:focus,#t-donnees:focus{outline:none}
 .etat{min-height:1.5em;margin-top:10px;font-size:16px;color:var(--gris);overflow-wrap:anywhere}
-@container page (max-width:1080px){.panneau{grid-template:"t" auto "f" 1fr "b" auto "e" auto/minmax(0,1fr);gap:26px}}
+#etat:empty{min-height:0;margin-top:8px}
+@container page (max-width:1080px){.panneau{grid-template:"t" auto "f" 1fr "b" auto "e" auto/minmax(0,1fr);gap:26px}.panneau[data-etat=envoye]{grid-template:"t" auto "b" auto "s" 1fr/minmax(0,1fr)}}
 @container page (max-width:680px){.devis{padding:calc(var(--t)*4) var(--t) calc(var(--t)*3)}.panneau{gap:24px;padding:28px 20px 24px}.champs{gap:18px}.champs>.demi{grid-column:1/-1}.envoi .bouton{flex:1 1 100%}}
 
 /* ── Faire passer l'adresse ── */
@@ -353,10 +366,10 @@ html:has(.vue[open]){overflow:hidden}
   </figure>
 </section>
 <script>
-/* Un lien peut porter le prénom de la personne qui l'envoie (…/#de=Camille). Il reste après le « # » : aucun serveur ne le reçoit. */
+/* Un lien peut porter le prénom de la personne qui l'envoie (…/#de=Prénom). Il reste après le « # » : aucun serveur ne le reçoit. */
 const propre = s => (s || "").normalize("NFC").replace(/['`´]/g, "’").replace(/&/g, " et ").replace(/[^\p{L}\p{M}’ .-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 24).replace(/[ .’-]+$/, "");
 const majuscule = s => s && s[0].toLocaleUpperCase("fr") + s.slice(1);
-const phrase = nom => `${nom || "On"} vous ${/^les |.\bet\b./i.test(nom) ? "ont" : "a"} parlé de\u00a0lui.`;   // « Camille vous a… », « Camille et Paul vous ont… »
+const phrase = nom => `${nom || "On"} vous ${/^les |.\bet\b./i.test(nom) ? "ont" : "a"} parlé de\u00a0lui.`;   // un prénom : « vous a » ; deux prénoms : « vous ont »
 const lireAdresse = () => new URLSearchParams(location.hash.slice(1).replace(/^photo-/, "photo="));
 const titre = document.querySelector("h1"), titreNeutre = titre.innerHTML;
 const ajusteTitre = () => { let k = 1; do titre.style.setProperty("--k", k.toFixed(2)); while (titre.scrollWidth > titre.clientWidth + 1 && (k -= .04) > .4); };
@@ -547,34 +560,41 @@ void main(){
   <div class="faience fixe" aria-hidden="true"><canvas></canvas></div>
   <form class="panneau" id="formulaire" autocomplete="on" novalidate>
     <div class="p-texte">
-      <h2 id="t-devis">Écrivez-lui.</h2>
-      <p>Quelques lignes suffisent. Ajoutez des photos de la pièce dans la conversation&nbsp;: c’est ce qui aide le plus.</p>
+      <h2 id="t-devis" tabindex="-1">Écrivez-lui.</h2>
+      <p id="intro">Quelques lignes suffisent. <span data-sans-feuille>Ajoutez des photos de la pièce dans la conversation&nbsp;: c’est ce qui aide le plus.</span><span data-feuille hidden>Gardez des photos de la pièce sous la main&nbsp;: c’est ce qui aide le plus ensuite.</span></p>
       <div class="direct"><a href="#devis" data-lien-tel hidden></a><a href="#devis" data-lien-mail hidden></a></div>
       <p class="gages" id="gages" hidden></p>
     </div>
     <div class="champs">
       <fieldset><legend>Vous voudriez refaire</legend><div class="choix">
         <label><input type="radio" id="p1" name="piece" value="une salle de bains" checked>Salle de bains</label>
-        <label><input type="radio" id="p2" name="piece" value="une cuisine">Cuisine</label>
-        <label><input type="radio" id="p3" name="piece" value="une douche">Douche</label>
-        <label><input type="radio" id="p4" name="piece" value="un appartement entier">Appartement</label>
-        <label><input type="radio" id="p5" name="piece" value="une autre pièce">Autre pièce</label>
+        <label><input type="radio" id="p2" name="piece" value="une douche">Douche</label>
+        <label><input type="radio" id="p3" name="piece" value="une cuisine">Cuisine</label>
+        <label><input type="radio" id="p4" name="piece" value="une chambre">Chambre</label>
+        <label><input type="radio" id="p5" name="piece" value="un appartement entier">Appartement</label>
+        <label><input type="radio" id="p6" name="piece" value="une autre pièce">Autre pièce</label>
       </div></fieldset>
       <div><label class="t" for="lieu">Où se trouve le chantier&nbsp;?</label><input type="text" id="lieu" name="lieu" autocomplete="address-level2" placeholder="Paris 11e, Montreuil…"></div>
       <div class="large"><label class="t" for="projet">Ce que vous avez en tête</label><textarea id="projet" name="projet" placeholder="Remplacer la baignoire par une douche, refaire le carrelage…"></textarea></div>
-      <div class="demi"><label class="t" for="part">Qui vous a donné l’adresse&nbsp;?</label><input type="text" id="part" name="part" autocomplete="off" placeholder="Camille, un voisin…"></div>
+      <div class="demi part"><label class="t" for="part">Qui vous a parlé de lui&nbsp;?</label><input type="text" id="part" name="part" autocomplete="off" placeholder="Un voisin…"></div>
       <div class="demi"><label class="t" for="prenom">Votre prénom</label><input type="text" id="prenom" name="prenom" autocomplete="given-name"></div>
+      <div class="demi" data-feuille hidden><label class="t" for="contact">Votre téléphone ou e-mail</label><input type="text" id="contact" name="contact" autocomplete="tel" aria-describedby="err-contact"></div>
+      <p class="erreur" id="err-contact" hidden>Il faut un téléphone ou un e-mail pour vous répondre.</p>
+      <div class="piege" aria-hidden="true"><label for="site">Ne pas remplir</label><input type="text" id="site" name="site" tabindex="-1" autocomplete="off"></div>
     </div>
     <div class="bulle"><b>Votre message</b><p id="apercu">Bonjour, je voudrais refaire une salle de bains.</p></div>
     <div class="envoi-bloc">
-      <p class="relais" id="relais">Son numéro n’est pas encore sur le site. Envoyez ce message à la personne qui vous a donné l’adresse&nbsp;: elle le lui fera suivre.</p>
+      <p class="relais" id="relais">Son numéro n’est pas encore sur le site. Envoyez ce message à la personne qui vous a parlé de lui&nbsp;: elle le lui fera suivre.</p>
       <div class="envoi">
+        <button class="bouton" type="submit" id="b-envoi" data-feuille hidden>Envoyer ma demande</button>
         <a class="bouton" id="b-wa" href="https://wa.me/" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
         <a class="bouton clair" id="b-mail" href="mailto:" hidden>Envoyer par e-mail</a>
         <button class="lien" type="button" id="b-copie">Copier le message</button>
       </div>
       <p class="etat" id="etat" role="status"></p>
+      <p class="petit" data-feuille hidden>Votre demande est enregistrée pour vous répondre, et pour rien d’autre. <button type="button" class="lien" id="b-donnees">Vos données</button></p>
     </div>
+    <div class="fini"><a class="bouton" href="#passer">Faire passer l’adresse</a><button class="lien" type="button" id="b-autre">Écrire une autre demande</button></div>
   </form>
 </section>
 
@@ -632,9 +652,12 @@ void main(){
     <dt>Médiateur de la consommation</dt><dd data-e="mediateur" class="vide">À compléter</dd>
     <dt>Hébergeur du site</dt><dd data-e="hebergeur" class="vide">À compléter</dd>
   </dl>
-  <h3>Vos données</h3>
-  <p>Le formulaire n’enregistre rien sur ce site&nbsp;: il prépare un message que vous envoyez vous-même, depuis WhatsApp ou votre messagerie. Aucun champ n’est obligatoire. La page n’utilise aucun outil de suivi. L’hébergeur, GitHub, enregistre l’adresse IP des visiteurs pour des raisons de sécurité.</p>
-  <p>Une fois le message envoyé, l’entreprise reçoit ce que vous y avez mis&nbsp;: prénom, lieu du chantier, description, photos et, si vous l’indiquez, le nom de la personne qui vous a donné l’adresse. Si vous passez par cette personne, elle lit aussi votre message. L’entreprise s’en sert pour vous répondre et préparer le devis que vous demandez, et rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Elle garde ces informations trois ans au plus après votre dernier échange. Un message WhatsApp passe aussi par les services de Meta, selon ses propres règles.</p>
+  <h3 id="t-donnees" tabindex="-1">Vos données</h3>
+  <p data-feuille hidden>Quand vous appuyez sur «&nbsp;Envoyer ma demande&nbsp;», ce que vous avez écrit est enregistré dans une feuille Google Sheets&nbsp;: prénom, téléphone ou e-mail, lieu, description du chantier et, si vous l’indiquez, la personne qui vous a parlé de lui. Avant cela, rien n’est enregistré. Seul un moyen de vous joindre est obligatoire.</p>
+  <p data-feuille hidden>L’entreprise et la personne qui l’aide à tenir ce site lisent cette feuille, pour vous répondre et préparer le devis que vous demandez, et pour rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Votre demande y reste trois ans au plus après votre dernier échange. Google héberge la feuille et peut la traiter hors d’Europe, selon ses propres règles.</p>
+  <p data-sans-feuille>Le formulaire n’enregistre rien sur ce site&nbsp;: il prépare un message que vous envoyez vous-même, depuis WhatsApp ou votre messagerie. Aucun champ n’est obligatoire.</p>
+  <p data-sans-feuille>Une fois le message envoyé, l’entreprise reçoit ce que vous y avez mis&nbsp;: prénom, lieu du chantier, description, photos et, si vous l’indiquez, le nom de la personne qui vous a parlé de lui. Si vous passez par cette personne, elle lit aussi votre message. L’entreprise s’en sert pour vous répondre et préparer le devis que vous demandez, et rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Elle garde ces informations trois ans au plus après votre dernier échange. Un message WhatsApp passe aussi par les services de Meta, selon ses propres règles.</p>
+  <p>La page n’utilise aucun outil de suivi. L’hébergeur, GitHub, enregistre l’adresse IP des visiteurs pour des raisons de sécurité.</p>
   <p>Le prénom ajouté pour faire passer l’adresse voyage dans le lien que vous envoyez, et nulle part ailleurs&nbsp;: les personnes qui ouvrent ce lien le lisent, le site ne le garde pas.</p>
   <p>Pour consulter, corriger ou faire effacer ces informations, écrivez à l’entreprise aux coordonnées ci-dessus. Si sa réponse ne vous convient pas, vous pouvez saisir la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.</p>
   <h3>Photos</h3>
@@ -654,6 +677,7 @@ const ENTREPRISE = {
   zone: "",           // ex. "Paris et en petite couronne"
   telephone: "",      // ex. "06 12 34 56 78"
   whatsapp: "",       // numéro WhatsApp s'il est différent du téléphone
+  demandes: "",       // lien du script de la feuille Google qui reçoit les demandes (finit par /exec)
   email: "",
   instagram: "",      // adresse complète du compte
   facebook: "",
@@ -679,7 +703,10 @@ const ENTREPRISE = {
   if (E.email) branche("[data-lien-mail]", "mailto:" + E.email, E.email);
   if (E.instagram) branche("[data-lien-insta]", E.instagram);
   if (E.facebook) branche("[data-lien-fb]", E.facebook);
-  const numero = inter(E.whatsapp || E.telephone); $("#relais").hidden = !!(numero || E.email); $("#b-mail").hidden = !E.email;
+  const numero = inter(E.whatsapp || E.telephone); $("#b-mail").hidden = !E.email;
+  /* Avec la feuille Google, la demande part d'ici ; sans elle, on prépare un message à envoyer soi-même */
+  const feuille = E.demandes; for (const el of $$("[data-feuille]")) el.hidden = !feuille; for (const el of $$("[data-sans-feuille]")) el.hidden = !!feuille;
+  $("#formulaire").dataset.mode = feuille ? "feuille" : "message"; $("#relais").hidden = !!(numero || E.email || feuille); $("#b-copie").hidden = !!feuille; $("#b-wa").hidden = !!feuille && !numero; $("#b-wa").classList.toggle("clair", !!feuille);
   const gages = [E.devis, E.assurance && "Assurance décennale\u00a0: " + E.assurance].filter(Boolean);
   if (gages.length) { $("#gages").textContent = gages.join(". ") + "."; $("#gages").hidden = false; }
   if (E.nom) {   // fiche de l'entreprise, lue par les moteurs de recherche
@@ -797,6 +824,7 @@ const ENTREPRISE = {
   /* Mentions légales */
   const mentions = $("#mentions");
   $("#b-mentions").addEventListener("click", () => { mentions.showModal(); $("#t-ment").focus(); mentions.scrollTop = 0; });
+  $("#b-donnees").addEventListener("click", () => { mentions.showModal(); $("#t-donnees").focus(); $("#t-donnees").scrollIntoView({block: "start", behavior: "instant"}); });
   $("#m-ferme").addEventListener("click", () => mentions.close());
   mentions.addEventListener("click", e => { if (e.target === mentions) mentions.close(); });
 
@@ -809,12 +837,12 @@ const ENTREPRISE = {
 
   /* Lui écrire : le message s'écrit pendant qu'on remplit, rien n'est envoyé ni gardé par la page */
   const apercu = $("#apercu"), etat = $("#etat"), wa = $("#b-wa"), mail = $("#b-mail");
-  const de = q => {   // « de la part de Camille », « d'un voisin », « du voisin »
+  const de = q => {   // « d'un voisin », « du voisin », « de Paul »
     q = q.replace(/[.,;\s]+$/, "").replace(/^(une?|le|la|les|mon|ma|mes|notre|nos|votre)\s/i, m => m.toLowerCase());
     return /^le\s/.test(q) ? "du " + q.slice(3) : /^les\s/.test(q) ? "des " + q.slice(4) : (/^([aeiouàâäéèêëîïôöûü]|y[^aeiou])/i.test(q) ? "d’" : "de ") + q;
   };
   const message = () => {
-    const v = n => (form.elements[n].value || "").trim(), lieu = v("lieu"), projet = v("projet"), qui = v("prenom");
+    const v = n => (form.elements[n].value || "").trim(), lieu = v("lieu"), projet = v("projet"), qui = [v("prenom"), v("contact")].filter(Boolean).join(", ");
     return `Bonjour, ${v("part") ? `je viens de la part ${de(v("part"))}. Je` : "je"} voudrais refaire ${v("piece")}${lieu ? ` (${lieu})` : ""}.` + (projet ? `\n${projet}` : "") + (qui ? `\n${qui}` : "");
   };
   function ecrit() {
@@ -823,7 +851,25 @@ const ENTREPRISE = {
     mail.href = `mailto:${E.email}?subject=${encodeURIComponent("Demande de devis")}&body=${encodeURIComponent(m)}`;
   }
   form.addEventListener("input", ecrit);
-  form.addEventListener("submit", e => { e.preventDefault(); wa.focus(); });
+
+  /* Envoi vers la feuille Google : une ligne par demande, et le même numéro de demande si on réessaie */
+  const contact = form.elements.contact, erreur = $("#err-contact"), envoi = $("#b-envoi"), titreForm = $("#t-devis"), intro = $("#intro"), avant = [titreForm.textContent, intro.innerHTML]; let id;
+  contact.addEventListener("input", () => { contact.removeAttribute("aria-invalid"); erreur.hidden = true; });
+  const montrePanneau = () => { ajuste(); devis.scrollIntoView({block: "start", behavior: doux ? "smooth" : "instant"}); titreForm.focus({preventScroll: true}); };
+  form.addEventListener("submit", async e => {
+    e.preventDefault(); if (!feuille) return wa.focus();
+    const v = n => form.elements[n].value.trim(), c = v("contact");
+    if (!/^\S+@\S+\.\S{2,}$/.test(c) && c.replace(/\D/g, "").length < 8) { erreur.hidden = false; contact.setAttribute("aria-invalid", "true"); ajuste(); return contact.focus(); }
+    if (feuille === "maquette") return etat.textContent = "Dans cette maquette, rien ne part. Sur le site en ligne, la demande arrive dans la feuille Google.";
+    const demande = {id: id ||= crypto.randomUUID?.() || String(Math.random()).slice(2), duree: Math.round(performance.now()), site: v("site"), piece: form.querySelector("[name=piece]:checked").parentNode.textContent.trim(),
+      lieu: v("lieu"), projet: v("projet"), part: v("part"), prenom: v("prenom"), contact: c};
+    envoi.disabled = true; envoi.textContent = "Envoi…"; etat.textContent = ""; let ok = false;
+    try { const r = await fetch(feuille, {method: "POST", body: JSON.stringify(demande), signal: AbortSignal.timeout?.(25000)}); ok = (await r.json()).ok === true; } catch {}
+    envoi.disabled = false; envoi.textContent = "Envoyer ma demande";
+    if (!ok) { $("#b-copie").hidden = false; ajuste(); return etat.textContent = "L’envoi n’a pas marché. Réessayez dans un instant, ou copiez votre message et envoyez-le à la personne qui vous a parlé de lui."; }
+    id = null; form.dataset.etat = "envoye"; titreForm.textContent = "C’est envoyé."; intro.textContent = `Votre demande est bien arrivée, avec de quoi vous joindre\u00a0: ${c.replace(/ /g, "\u00a0")}.`; montrePanneau();
+  });
+  $("#b-autre").addEventListener("click", () => { delete form.dataset.etat; titreForm.textContent = avant[0]; intro.innerHTML = avant[1]; form.elements.projet.value = ""; $("#b-copie").hidden = true; ecrit(); montrePanneau(); });
   $("#b-copie").addEventListener("click", async () => {
     if (await copie(message())) etat.textContent = "Message copié. Collez-le où vous voulez.";
     else { getSelection().selectAllChildren(apercu); etat.textContent = "Le message est sélectionné\u00a0: copiez-le avec votre clavier ou un appui long."; }
