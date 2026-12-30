@@ -2,16 +2,16 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Rénovation salles de bains Paris</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Rénovation de salles de bains et d’appartements à Paris et en Île-de-France : marbre, carrelage, douches à l’italienne, meubles et lumière. Chantiers en photos et demande de devis.">
+<title>Rénovation à Paris : salles de bains, cuisines, appartements</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Rénovation de salles de bains, de cuisines et d’appartements à Paris et en Île-de-France : marbre, carrelage, douches, meubles et lumière. Huit réalisations en photos.">
 <link rel="canonical" href="https://raphael04c.github.io/renovation/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://raphael04c.github.io/renovation/">
-<meta property="og:title" content="Rénovation de salles de bains à Paris">
-<meta property="og:description" content="Marbre, carrelage, douches à l’italienne, meubles et lumière. Sept réalisations en photos et demande de devis.">
-<meta property="og:image" content="https://raphael04c.github.io/renovation/partage.jpg?v=2">
+<meta property="og:title" content="Rénovation à Paris : salles de bains, cuisines, appartements">
+<meta property="og:description" content="Marbre, carrelage, meubles, lumière. Huit réalisations en photos, et de quoi lui écrire.">
+<meta property="og:image" content="https://raphael04c.github.io/renovation/partage.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,10 +22,12 @@
 <noscript><style>.faience{background-image:url(photos/faience-frise.webp)}</style></noscript>
 <link rel="preload" href="polices/geologica.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Tout part du carreau. --t est la largeur d'un carreau de faïence, --n le nombre de carreaux dans la page :
-   la photo d'accueil et le panneau de devis tombent toujours sur un joint, jamais au milieu d'un carreau. */
+/* Tout part du carreau : --t est la largeur d'un carreau de faïence, --n le nombre de carreaux dans la page. */
 /* Geologica, © The Geologisk Project Authors, licence SIL OFL 1.1 */
 @font-face{font-family:Geologica;src:url(polices/geologica.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* Chargées seulement si un prénom en a besoin : Олександр, Łukasz… */
+@font-face{font-family:Geologica;src:url(polices/geologica-cyrillique.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+400-45F,U+490-491}
+@font-face{font-family:Geologica;src:url(polices/geologica-latin-etendu.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-130,U+132-151,U+154-17E,U+1FC-21B,U+1E9E}
 :root{
   color-scheme:light;
   --mur:#f7f8f4; --blanc:#fff; --joint:#dce1cf; --trait:#b9c1a7;
@@ -35,17 +37,18 @@
   --j:5px; --foyer:var(--laiton);
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--mur);color:var(--encre);font:360 17px/1.6 Geologica,"Avenir Next",Avenir,"Segoe UI",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:rgb(70 92 52/.18)}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;background:var(--mur)}
+body{margin:0;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);background:var(--mur);color:var(--encre);font:360 17px/1.6 Geologica,"Avenir Next",Avenir,"Segoe UI",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:rgb(70 92 52/.18)}
 .page{container:page/inline-size}
 .page>*{--n:36;--t:calc(100cqw/var(--n));--g:calc(var(--t)*2)}
 @container page (min-width:1700px){.page>*{--n:44}}
 @container page (min-width:2300px){.page>*{--n:56}}
 @container page (max-width:1080px){.page>*{--n:24;--g:calc(var(--t)*1.5)}}
 @container page (max-width:680px){.page>*{--n:12;--g:18px}.faience{background-position:calc(var(--t)*-15) 0}}
-h1,h2,h3{margin:0;font-weight:500;font-variation-settings:"SHRP" 100;text-wrap:balance}
-h2{font-size:clamp(31px,3.7cqw,58px);line-height:1.06;letter-spacing:-.028em}
-h3{font-size:clamp(23px,2.15cqw,33px);line-height:1.12;letter-spacing:-.018em}
+h1,h2,h3,h4{margin:0;font-weight:500;font-variation-settings:"SHRP" 100;text-wrap:balance}
+h2{font-size:clamp(33px,3.9cqw,62px);line-height:1.04;letter-spacing:-.03em}
+h3{font-size:clamp(23px,2.15cqw,34px);line-height:1.12;letter-spacing:-.018em}
+h4{font-size:clamp(20px,1.75cqw,27px);line-height:1.15;letter-spacing:-.015em}
 p{margin:0;text-wrap:pretty}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
@@ -65,10 +68,16 @@ button,input,textarea{font:inherit;color:inherit}
 .photo{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:var(--pale);cursor:zoom-in;overflow:hidden;touch-action:manipulation}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .photo:focus-visible{outline-offset:-6px;outline-color:#fff;box-shadow:inset 0 0 0 9px var(--email-fonce)}
+.photo:focus-visible::after{content:"";position:absolute;inset:0;border:6px solid var(--email-fonce);box-shadow:inset 0 0 0 3px #fff}
 .faience{position:absolute;inset:auto 0 0;pointer-events:none;background:repeat-x 0 0/calc(3600%/var(--n)) auto}
 .faience canvas{display:block;width:100%;height:100%;opacity:0}
 .faience.vif canvas{opacity:1}
 .faience.fixe{background-image:url(photos/faience-frise.webp)}
+.n-mur{background:var(--mur)}
+.souris{display:none}
+@media (hover:hover) and (pointer:fine){.souris{display:inline}.doigt{display:none}}
+
+/* ── En-tête ── */
 .haut{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:clamp(14px,2.4cqw,38px);min-height:72px;padding:10px var(--g);background:var(--mur);border-bottom:1px solid var(--joint)}
 .marque{margin-right:auto;font-size:19px;font-weight:600;font-variation-settings:"SHRP" 100;letter-spacing:-.015em;line-height:1.15;text-decoration:none;padding:12px 0}
 .haut nav{display:flex;gap:clamp(14px,2.4cqw,38px)}
@@ -77,67 +86,83 @@ button,input,textarea{font:inherit;color:inherit}
 .haut>.bouton,.haut>.tel{flex:none}
 .haut .bouton{min-height:46px;padding:8px 20px;font-size:16px;white-space:nowrap}
 .haut .tel svg{display:none}
-.court{display:none}
-@container page (max-width:860px){.haut nav{display:none}}
-@container page (max-width:480px){.haut{min-height:64px;padding-block:8px}.long{display:none}.court{display:inline}.marque{font-size:17px}.haut{gap:8px}.haut .tel{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:2px;background:var(--pale)}.haut .tel svg{display:block}.haut .tel span{display:none}}
-.accueil{position:relative;display:grid;grid-template-columns:var(--g) minmax(0,1fr) calc(var(--t)*var(--ph,15)) var(--g);padding:calc(var(--t)*1) 0 calc(var(--t)*3)}
-@container page (min-width:1700px){.accueil{--ph:18}}
-.accueil>.faience{height:calc(var(--t)*7)}
-.accueil-texte{grid-column:2;display:flex;flex-direction:column;justify-content:center;padding:0 calc(var(--t)*1.2) calc(var(--t)*4.4) 0}
-h1{font-size:clamp(56px,8.3cqw,176px);line-height:.94;letter-spacing:-.045em;margin-left:-.045em;text-wrap:nowrap}
-.accueil-texte p{max-width:30em;margin-top:clamp(18px,2.1cqw,34px);font-size:clamp(18px,1.45cqw,23px);line-height:1.5}
+@container page (max-width:900px){.haut nav{display:none}}
+@container page (max-width:680px){
+  .haut{position:relative;min-height:58px;padding-block:5px;gap:8px;border:0}.haut>.bouton{display:none}.marque{font-size:18px}
+  .haut .tel{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:2px;background:var(--pale)}.haut .tel svg{display:block}.haut .tel span{display:none}
+}
+
+/* ── Accueil : la photo garde la découpe du miroir qu'il a posé, à la pente du toit ── */
+.accueil{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:calc(var(--t)*1.6);padding:calc(var(--t)*.8) var(--g) calc(var(--t)*2.4)}
+.accueil>.faience{height:calc(var(--t)*6)}
+.accueil-texte{display:flex;flex-direction:column;justify-content:center;padding-bottom:calc(var(--t)*4.2)}
+h1{font-size:calc(clamp(44px,8cqw,170px)*var(--k,1));line-height:.95;letter-spacing:-.045em;margin-left:-.045em}
+h1.nomme{font-size:calc(clamp(40px,6.8cqw,146px)*var(--k,1));line-height:.98}
+.suite p{max-width:29em;margin-top:clamp(18px,2.1cqw,34px);font-size:clamp(18px,1.45cqw,23px);line-height:1.5}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:clamp(22px,2.2cqw,36px)}
-.accueil-photo{grid-column:3;align-self:end;position:relative;margin:0;aspect-ratio:var(--ph,15)/calc(var(--ph,15)*1.1334);box-shadow:0 0 0 3px #d5dac5}
-.loupe{position:absolute;left:0;top:0;width:calc(var(--t)*5);height:calc(var(--t)*5);border:4px solid #fff;outline:1px solid rgb(27 38 22/.25);background-repeat:no-repeat;pointer-events:none;opacity:0;transition:opacity .15s}
-.loupe.on{opacity:1}
-@container page (max-width:1080px){
-  .accueil{--ph:11}
-  .accueil-texte{padding-right:var(--t)}
+.miroir{--coupe:polygon(0 0,33.3% 0,90.2% 19.5%,100% 52%,100% 100%,0 100%);position:relative;z-index:1;height:clamp(500px,calc(100svh - 72px - var(--t)*1.7),56cqw);aspect-ratio:804/1272;margin:0;background:#cfd6bc;clip-path:var(--coupe)}
+.miroir .photo{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);clip-path:var(--coupe)}
+.miroir img{object-position:50% 100%}
+.miroir figcaption{position:absolute;left:17px;bottom:17px;padding:6px 13px 7px;border-radius:2px;background:var(--nuit);color:#fff;font-size:16px;line-height:1.35;pointer-events:none}
+@container page (max-width:1080px){h1{font-size:calc(clamp(44px,7.3cqw,170px)*var(--k,1))}h1.nomme{font-size:calc(clamp(40px,6.1cqw,146px)*var(--k,1))}}
+@container page (max-width:820px){
+  .accueil{grid-template-columns:minmax(0,1fr);padding:14px 0 0}
+  .accueil-texte{display:contents}
+  .accueil>*,.accueil-texte>*{grid-column:1}
+  h1,h1.nomme{grid-row:1;padding:0 var(--g);margin:0 0 20px -.03em}
+  h1{font-size:calc(clamp(40px,14.4cqw,118px)*var(--k,1))} h1.nomme{font-size:calc(clamp(38px,12.6cqw,104px)*var(--k,1))}
+  .miroir{--coupe:polygon(0 0,68.3% 0,90.2% 8.5%,100% 45.5%,100% 100%,0 100%);grid-row:2;justify-self:center;width:clamp(250px,(100svh - 200px)*.9,min(100cqw - var(--g)*2,500px));height:auto;aspect-ratio:804/1120}
+  .accueil>.faience{grid-row:2;align-self:end;position:relative;inset:auto;height:calc(var(--t)*7);margin-bottom:calc(var(--t)*-2)}
+  .suite{grid-row:3;padding:calc(var(--t)*2 + 30px) var(--g) 0}
+  .suite p{margin-top:0}
 }
-@container page (max-width:680px){
-  .accueil{display:block;padding:30px 0 calc(var(--t)*3)}
-  .accueil-texte{padding:0 var(--g) 34px}
-  h1{font-size:clamp(50px,18.4cqw,112px)}
-  .accueil-photo{width:calc(var(--t)*10);margin:0 auto}
-}
-@container page (max-width:480px){.actions .lien{display:none}}
-.tete{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px calc(var(--t)*2);align-items:end;padding:clamp(64px,8cqw,132px) var(--g) clamp(28px,3.2cqw,52px)}
+@container page (max-width:680px){.actions{display:none}}
+
+/* ── Les chantiers ── */
+.tete{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px calc(var(--t)*2);align-items:end;padding:clamp(56px,7.4cqw,124px) var(--g) clamp(28px,3cqw,50px)}
 .tete p{max-width:32em;padding-bottom:.3em;font-size:18px;color:var(--gris)}
-.rang{display:grid;gap:var(--j);padding-bottom:var(--j);background:var(--joint)}
-.note{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:clamp(22px,2.4cqw,40px) clamp(18px,2cqw,34px) clamp(24px,2.6cqw,44px) var(--g)}
+.projet{display:grid;gap:var(--j);padding-bottom:var(--j);background:var(--joint)}
+.tete+.projet{padding-top:var(--j)}
+.bande{display:contents}
+.note{grid-area:n;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:clamp(22px,2.4cqw,42px) clamp(18px,2cqw,34px) clamp(24px,2.6cqw,46px)}
 .note p{max-width:34em}
-.n-pale{background:var(--pale)} .n-anis{background:var(--anis)} .n-mur{background:var(--mur)}
-.r1{grid-template-columns:9.6fr 8.75fr 17.65fr;padding-top:var(--j)}
-.r1 .b{aspect-ratio:3/4}
-.r2{grid-template-columns:11.5fr 14.9fr 9.6fr;grid-template-rows:1.22fr 1fr}
-.r2 .a{grid-row:1/3;aspect-ratio:.64}
-.r2 .a img{object-position:50% 78%}
-.r2 .note{grid-column:3;grid-row:1/3;padding-inline:clamp(18px,2cqw,34px) var(--g)}
-.r4{grid-template-columns:13.2fr 13.2fr 9.6fr;padding-top:var(--j)}
-.r4 .b{aspect-ratio:1500/1960}
-.r4 .note{padding-inline:clamp(18px,2cqw,34px) var(--g)}
-.r5{grid-template-columns:10.3fr 8.85fr 16.85fr}
-.r5 figure{display:flex;flex-direction:column;margin:0;background:var(--mur)}
-.r5 .photo{height:auto;flex:none}
-.r5 .a .photo{aspect-ratio:.86} .r5 .b .photo{aspect-ratio:.739} .r5 .c .photo{aspect-ratio:1.407}
-.r5 figcaption{display:grid;gap:8px;padding:22px clamp(18px,2cqw,34px) 34px}
-.r5 .a figcaption{padding-left:var(--g)} .r5 .c figcaption{padding-right:var(--g)}
+.n-pale{background:var(--pale)} .n-anis{background:var(--anis)}
+.projet .a{grid-area:a} .projet .b{grid-area:b} .projet .c{grid-area:c} .projet .d{grid-area:d} .projet .e{grid-area:e}
+.p1{grid-template:"a n n" minmax(calc(var(--t)*6.1),1fr) "a b c" calc(var(--t)*9.7)/14fr 14.7fr 7.3fr}
+.p1 .note{padding-right:var(--g)}
+.p2{grid-template:"b c a" calc(var(--t)*8.3) "n n a" minmax(calc(var(--t)*6),1fr)/9.6fr 15.2fr 11.2fr}
+.p2 .note{justify-content:center;padding-left:var(--g)}
+.p2 .a img{object-position:50% 88%}
+.p4{grid-template:"n a b" calc(var(--t)*15.2)/9.6fr 13.2fr 13.2fr}
+.p4 .note{padding-left:var(--g)}
+.p5{padding-top:var(--j);grid-template:"a a a b b n n" calc(var(--t)*15.6) "c c d d e e e" calc(var(--t)*13.1)/8fr 3fr 1fr 10fr 1fr 5fr 8fr}
+.p5 .note{padding-right:var(--g)}
+.autour .note{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.autour .bande{display:grid;grid-template-columns:10.3fr 8.85fr 16.85fr;gap:var(--j)}
+.autour figure{display:flex;flex-direction:column;margin:0;background:var(--mur)}
+.autour .photo{flex:none;height:auto}
+.autour figure:nth-child(1) .photo{aspect-ratio:.86} .autour figure:nth-child(2) .photo{aspect-ratio:.739} .autour figure:nth-child(3) .photo{aspect-ratio:1.407}
+.autour figcaption{display:grid;gap:8px;padding:22px clamp(18px,2cqw,34px) 34px}
+.autour figure:first-child figcaption{padding-left:var(--g)} .autour figure:last-child figcaption{padding-right:var(--g)}
+/* Sur tablette et téléphone, les photos d'un chantier se font glisser du doigt */
 @container page (max-width:1080px){
-  .r1{grid-template-columns:.75fr 1.508fr}
-  .r1 .note,.r2 .note,.r4 .note{grid-column:1/-1;grid-row:1;justify-content:start;padding:30px var(--g) 32px}
-  .r2{grid-template-columns:1fr 1.08fr;grid-template-rows:auto 1.22fr 1fr} .r2 .a{grid-row:2/4}
-  .r4{grid-template-columns:1fr 1fr}
-  .r5{grid-template-columns:1.164fr 1fr} .r5 .c{grid-column:1/-1}
-  .r5 .c figcaption{padding-left:var(--g)}
+  .projet{display:block;padding:0}
+  .projet .note{position:static;width:auto;height:auto;clip-path:none;padding:32px var(--g) 28px}
+  .bande,.autour .bande{display:flex;gap:var(--j);padding:var(--j) 0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--joint)}
+  .bande::-webkit-scrollbar{display:none}
+  .bande>*{flex:1 0 min(82cqw,420px);scroll-snap-align:start}
+  .bande>div{aspect-ratio:4/5}
+  .p2 .a img{object-position:50% 78%} .p1 .b img{object-position:30% 50%}
+  .autour .bande>figure .photo{aspect-ratio:1!important}
+  .autour figcaption,.autour figure:first-child figcaption,.autour figure:last-child figcaption{padding:18px 20px 26px}
 }
 @container page (max-width:680px){
-  .tete{grid-template-columns:minmax(0,1fr);padding:60px var(--g) 28px}
-  .r1{grid-template-columns:minmax(0,1fr)} .r1 .c{order:-1;aspect-ratio:1.3} .r1 .note{order:-2;grid-row:auto}
-  .r2{grid-template-columns:1fr 1fr;grid-template-rows:none} .r2 .a{grid-column:1/-1;grid-row:auto;aspect-ratio:.8} .r2 .b{aspect-ratio:1}
-  .r5{grid-template-columns:minmax(0,1fr)} .r5 .b .photo{aspect-ratio:.86}
-  .r5 figcaption{padding:18px var(--g) 30px}
+  .tete{grid-template-columns:minmax(0,1fr);padding:52px var(--g) 26px}
 }
-.nuit{--foyer:var(--anis);display:grid;grid-template-columns:var(--g) minmax(0,1fr) calc(var(--t)*var(--ph,15)) var(--g);row-gap:16px;padding:clamp(56px,6.6cqw,112px) 0;background:var(--nuit);color:#eef2e6}
+.loupe{position:absolute;left:0;top:0;z-index:1;width:190px;height:190px;border:4px solid #fff;outline:1px solid rgb(27 38 22/.25);background-repeat:no-repeat;pointer-events:none}
+
+/* ── Le même meuble, à trois moments ── */
+.nuit{--foyer:var(--anis);display:grid;grid-template-columns:var(--g) minmax(0,1fr) calc(var(--t)*var(--ph,15)) var(--g);row-gap:16px;padding:clamp(56px,5.6cqw,96px) 0;background:var(--nuit);color:#eef2e6}
 @container page (min-width:1700px){.nuit{--ph:18}}
 .nuit>*{grid-column:2;margin-right:calc(var(--t)*2)}
 .nuit-texte{grid-row:1;align-self:start}
@@ -160,12 +185,18 @@ h1{font-size:clamp(56px,8.3cqw,176px);line-height:.94;letter-spacing:-.045em;mar
 .etiq.g{left:14px}.etiq.d{right:14px}
 @container page (max-width:1080px){.nuit{--ph:11}.nuit>*{margin-right:var(--t)}.nuit .pierre{margin-top:200px}}
 @container page (max-width:680px){
-  .nuit{display:flex;flex-direction:column;gap:14px;padding:56px 0 48px}
-  .nuit>*{margin:0} .nuit-texte,.nuit>.cote,.nuit>.cotes{padding-inline:var(--g)}
-  .nuit .pierre{align-self:stretch;margin-top:18px} .nuit>.avap{margin-top:26px}
+  .nuit{grid-template-columns:var(--g) 40cqw minmax(0,1fr) var(--g);gap:16px 0;padding:50px 0 40px}
+  .nuit>*{margin:0}
+  .nuit-texte{grid-column:2/4;grid-row:1}
+  .nuit>.avap{grid-column:1/-1;grid-row:2;margin-top:8px;aspect-ratio:.82}
+  .nuit>.cotes{grid-column:2/4;grid-row:3;gap:18px}
+  .nuit .pierre{grid-column:2;grid-row:4;align-self:start;margin-top:14px;aspect-ratio:1}
+  .nuit>.cote{grid-column:3;grid-row:4;margin-top:14px;padding-left:18px}
 }
+
+/* ── Les finitions, en damier ── */
 .damier{--c:calc((100cqw - 5*var(--j))/6);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--j);padding-block:var(--j);background:var(--joint)}
-.carre{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(var(--c),1fr);gap:var(--j)}
+.carre{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(var(--c),1fr);gap:var(--j);margin:0}
 .carre .dit{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:clamp(14px,1.5cqw,26px);background:var(--mur)}
 .carre .dit p{font-size:16px;line-height:1.45;color:var(--gris)}
 .carre h3{font-size:clamp(20px,1.75cqw,27px)}
@@ -175,72 +206,96 @@ h1{font-size:clamp(56px,8.3cqw,176px);line-height:.94;letter-spacing:-.045em;mar
   .carre:nth-child(n)>div:first-child{order:0} .carre:nth-child(4n+3)>div:first-child,.carre:nth-child(4n+4)>div:first-child{order:2}
 }
 @container page (max-width:680px){
-  .damier{--c:calc((100cqw - var(--j))/2);grid-template-columns:minmax(0,1fr)}
-  .carre:nth-child(n)>div:first-child{order:0} .carre:nth-child(even)>div:first-child{order:2}
+  .damier{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .damier::-webkit-scrollbar{display:none}
+  .carre{flex:0 0 46cqw;grid-template-columns:minmax(0,1fr);grid-template-rows:46cqw 1fr;scroll-snap-align:start}
+  .carre:nth-child(n)>div:first-child{order:0}
+  .carre .dit{justify-content:flex-start;gap:5px;padding:14px 14px 20px}
 }
-.lui{display:grid;grid-template-columns:calc(var(--t)*15) minmax(0,1fr);background:var(--mur)}
-.lui>.portrait{min-height:calc(var(--t)*21.5)}
-.lui .texte{align-self:center;padding:clamp(48px,6cqw,96px) var(--g) clamp(48px,6cqw,96px) calc(var(--t)*2.4)}
-.lui .texte>p{max-width:33em;margin-top:22px;font-size:18px}
-.lui>.sans img{object-position:14% 50%}
-.lui h3{margin-top:clamp(36px,4cqw,60px)}
-.lui p+ol{margin-top:36px}
-.lui ol{margin:14px 0 0;padding:0;list-style:none;counter-reset:e}
-.lui li{counter-increment:e;display:grid;grid-template-columns:2.1em minmax(0,1fr);padding:15px 0;border-top:1px solid var(--joint)}
-.lui li::before{content:counter(e);font-weight:500;font-variation-settings:"SHRP" 100;color:var(--laiton)}
-.lui li strong{display:block;font-weight:500}
-.lui li span{display:block;max-width:36em;color:var(--gris)}
-@container page (max-width:1080px){.lui{grid-template-columns:calc(var(--t)*10) minmax(0,1fr);align-items:start}.lui .texte{padding-left:calc(var(--t)*1.5)}.lui>.portrait{align-self:stretch}}
-@container page (max-width:680px){.lui{display:block}.lui>.portrait{min-height:0;aspect-ratio:.86}.lui .portrait img{object-position:50% 72%}.lui .texte{padding:40px var(--g) 60px}}
+
+/* ── Comment ça se passe ── */
+.etapes{padding:clamp(54px,6cqw,104px) var(--g) clamp(52px,6cqw,104px)}
+.etapes ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px calc(var(--t)*.7);margin:clamp(26px,3cqw,50px) 0 0;padding:0;list-style:none;counter-reset:e}
+.etapes li{counter-increment:e;padding-top:14px;border-top:2px solid var(--email)}
+.etapes li::before{content:counter(e);display:block;font-weight:500;font-variation-settings:"SHRP" 100;color:var(--laiton)}
+.etapes li strong{display:block;margin-top:2px;font-size:19px;font-weight:500;line-height:1.3}
+.etapes li span{display:block;margin-top:6px;color:var(--gris);line-height:1.5}
+@container page (max-width:1080px){.etapes ol{grid-template-columns:repeat(6,minmax(0,1fr))}.etapes li{grid-column:span 2}.etapes li:nth-child(n+4){grid-column:span 3}}
+@container page (max-width:680px){
+  .etapes ol{display:block;margin-top:20px}
+  .etapes li{display:grid;grid-template-columns:1.9em minmax(0,1fr);padding:13px 0;border-top:1px solid var(--joint)}
+  .etapes li strong{margin:0;font-size:17px;line-height:inherit}.etapes li span{grid-column:2;margin:0}
+}
+
+/* ── Lui écrire ── */
 .devis{position:relative;padding:calc(var(--t)*4) var(--g) calc(var(--t)*3);overflow:hidden}
 .devis>.faience{inset:0;background-repeat:repeat}
-.panneau{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:40px calc(var(--t)*2);padding:clamp(28px,4cqw,72px);background:var(--blanc);box-shadow:0 0 0 3px #d5dac5}
-.p-texte{display:flex;flex-direction:column}
+.panneau{position:relative;display:grid;grid-template:"t f" auto "b f" 1fr "b e" auto/minmax(0,1fr) minmax(0,1.08fr);gap:32px calc(var(--t)*2);padding:clamp(28px,4cqw,72px);background:var(--blanc);box-shadow:0 0 0 3px #d5dac5}
+.p-texte{grid-area:t}
 .p-texte>p{max-width:28em;margin-top:18px;font-size:18px;color:var(--gris)}
 .direct{display:grid;gap:4px;margin-top:22px;font-size:18px}
 .p-texte>.gages{margin-top:14px;font-size:16px;color:var(--encre)}
+.direct:not(:has(a:not([hidden]))){display:none}
 .direct a{justify-self:start;padding:8px 0;font-weight:500;text-underline-offset:.3em;text-decoration-color:var(--trait)}
-.bulle{position:relative;margin-top:auto;padding-top:34px}
-.bulle b{display:block;margin-bottom:8px;font-size:15px;font-weight:400;color:var(--gris)}
-.bulle p{padding:20px 24px;font-size:20px;line-height:1.5;border-radius:2px;background:var(--anis);white-space:pre-line;overflow-wrap:anywhere}
-.bulle p::after{content:"";position:absolute;left:22px;bottom:-11px;border:6px solid transparent;border-top-color:var(--anis);border-left-color:var(--anis)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:20px 18px}
-form>*{grid-column:1/-1}
-form>.demi{grid-column:auto}
+.bulle{grid-area:b;align-self:start;position:relative;padding-bottom:12px}
+.bulle b,.t,legend{display:block;margin-bottom:8px;padding:0;font-weight:500}
+.bulle p{padding:18px 22px;font-size:19px;line-height:1.5;border-radius:2px;background:var(--anis);white-space:pre-line;overflow-wrap:anywhere}
+.bulle p::after{content:"";position:absolute;left:22px;bottom:1px;border:6px solid transparent;border-top-color:var(--anis);border-left-color:var(--anis)}
+.champs{grid-area:f;display:grid;grid-template:auto auto 1fr/1fr 1fr;gap:20px 18px}
+.champs>*{grid-column:1/-1}
+.champs>.demi{grid-column:auto;display:flex;flex-direction:column;justify-content:flex-end}
+.champs>.large{display:flex;flex-direction:column}.large textarea{flex:1}
 fieldset{margin:0;padding:0;border:0}
-legend,label.t{display:block;margin-bottom:8px;padding:0;font-weight:500}
 .choix{display:flex;flex-wrap:wrap;gap:8px}
 .choix label{position:relative;display:inline-flex;align-items:center;min-height:46px;padding:8px 16px;border-radius:2px;background:var(--pale);cursor:pointer;touch-action:manipulation;transition:background-color .15s}
 .choix label:hover{background:var(--joint)}
 .choix input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 .choix label:has(:checked){background:var(--email);color:#fff}
 .choix label:has(:focus-visible){outline:3px solid var(--foyer);outline-offset:3px}
-input[type=text],input[type=tel],textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #8b957b;border-radius:2px;background:#fff}
-textarea{min-height:116px;resize:vertical}
-input[type=text]:hover,input[type=tel]:hover,textarea:hover{border-color:var(--email)}
+input[type=text],textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #8b957b;border-radius:2px;background:#fff}
+textarea{min-height:92px;resize:vertical}
+input[type=text]:hover,textarea:hover{border-color:var(--email)}
 ::placeholder{color:#6d775f;opacity:1}
-.envoi{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;padding-top:4px}
-.etat{min-height:1.5em;margin:0;font-size:16px;color:var(--gris)}
-@container page (max-width:1080px){.panneau{grid-template-columns:minmax(0,1fr)}.bulle{margin-top:0}}
-@container page (max-width:680px){.devis{padding:calc(var(--t)*4) var(--t) calc(var(--t)*3)}.panneau{padding:28px 20px 30px}form>.demi{grid-column:1/-1}.envoi .bouton{flex:1 1 100%}}
+.envoi-bloc{grid-area:e;align-self:end}
+.envoi{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.relais{max-width:34em;margin-bottom:16px;padding-left:14px;border-left:3px solid var(--anis)}
+.etat{min-height:1.5em;margin-top:10px;font-size:16px;color:var(--gris);overflow-wrap:anywhere}
+@container page (max-width:1080px){.panneau{grid-template:"t" auto "f" 1fr "b" auto "e" auto/minmax(0,1fr);gap:26px}}
+@container page (max-width:680px){.devis{padding:calc(var(--t)*4) var(--t) calc(var(--t)*3)}.panneau{gap:24px;padding:28px 20px 24px}.champs{gap:18px}.champs>.demi{grid-column:1/-1}.envoi .bouton{flex:1 1 100%}}
+
+/* ── Faire passer l'adresse ── */
 .passe{display:grid;grid-template-columns:calc(var(--t)*17) minmax(0,1fr);background:var(--anis)}
-.passe-texte{align-self:center;padding:clamp(52px,6cqw,100px) calc(var(--t)*1.6) clamp(48px,5.6cqw,92px) var(--g)}
-.passe-texte>p{max-width:29em;margin-top:18px;font-size:18px}
-.passe .envoi{padding-top:26px}
+.passe-texte{align-self:center;padding:clamp(52px,5cqw,88px) calc(var(--t)*1.6) clamp(44px,4.6cqw,80px) var(--g)}
+.passe-texte>p{max-width:29em;margin-top:16px;font-size:18px}
+.prenom{max-width:25em;margin-top:24px}
+.passe .prenom input{border-color:#77834f}
+.passe-texte>.lira{margin-top:14px;font-size:17px}
+.lira strong{display:block;font-size:25px;font-weight:500;font-variation-settings:"SHRP" 100;letter-spacing:-.02em;line-height:1.25;overflow-wrap:anywhere}
+.passe .envoi{padding-top:22px}
 .passe .lien{text-decoration-color:#8a9a5c}
-.passe-texte>.etat{margin-top:14px;font-size:16px;color:var(--encre);overflow-wrap:anywhere}
+.passe-texte>.etat{margin-top:10px;font-size:16px;color:var(--encre)}
 .mur-code{position:relative;overflow:hidden;display:grid;place-items:center;min-height:calc(var(--t)*13);background:#f6f8f1}
 .mur-code svg{display:block;width:min(86cqw,calc(var(--t)*11.7));overflow:visible}
 @container page (max-width:1080px){.passe{grid-template-columns:calc(var(--t)*12) minmax(0,1fr)}.mur-code svg{width:calc(var(--t)*10.4)}}
-@container page (max-width:680px){.passe{display:block}.passe-texte{padding:54px var(--g) 40px}.passe .envoi .bouton{flex:1 1 100%}.mur-code{min-height:0;aspect-ratio:1}.mur-code svg{width:100%}}
+@container page (max-width:680px){.passe{display:block}.passe-texte{padding:50px var(--g) 30px}.passe .envoi .bouton{flex:1 1 100%}.mur-code{min-height:0;aspect-ratio:1}.mur-code svg{width:100%}}
+
+/* ── Pied, et barre sous le pouce ── */
 .pied{--foyer:var(--anis);display:flex;flex-wrap:wrap;align-items:baseline;gap:10px clamp(20px,3cqw,44px);padding:38px var(--g) 42px;background:var(--nuit);color:#dfe6d2;font-size:16px}
 .pied .marque{color:#fff;padding:12px 0}
 .pied a:not(.marque),.pied button{padding:10px 0;text-underline-offset:.35em;text-decoration-color:#6f7f5c}
 .pied .lien{font-weight:360;font-size:16px}
 @container page (max-width:680px){.pied .marque{flex-basis:100%}}
+.pouce{display:none}
+@media (max-width:696px){
+  .pouce{position:fixed;z-index:15;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.25fr;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--mur);border-top:1px solid var(--joint);transition:transform .25s,visibility .25s}
+  .pouce.cache{transform:translateY(105%);visibility:hidden}
+  html{scroll-padding-bottom:86px}
+}
+
+/* ── Fenêtres ── */
 dialog{color:var(--encre)}
 html:has(.vue[open]){overflow:hidden}
-.vue{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--nuit);color:#eef2e6;--foyer:var(--anis);overscroll-behavior:contain}
+.vue{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0 0 env(safe-area-inset-bottom);border:0;background:var(--nuit);color:#eef2e6;--foyer:var(--anis);overscroll-behavior:contain}
 .vue[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
 .vue-haut{display:flex;align-items:center;gap:8px;padding:10px 14px 10px 22px}
 .vue-haut p{flex:1 1 0;min-width:0;line-height:1.25;font-variant-numeric:tabular-nums}
@@ -268,33 +323,50 @@ html:has(.vue[open]){overflow:hidden}
 </style>
 </head>
 <body>
-<a class="evite" href="#realisations">Aller aux réalisations</a>
+<a class="evite" href="#realisations">Aller aux chantiers</a>
 <div class="page">
 
 <header class="haut">
-  <a class="marque" href="#accueil" translate="no"><span class="vide" data-e="nom">Nom de l’entreprise</span></a>
+  <a class="marque" href="#accueil" translate="no" data-e="nom">Rénovation à Paris</a>
   <nav aria-label="Sections de la page">
-    <a href="#realisations">Réalisations</a>
-    <a href="#finitions">Finitions</a>
-    <a href="#deroule">Déroulé d’un chantier</a>
+    <a href="#realisations">Ses chantiers</a>
+    <a href="#finitions">Les finitions</a>
+    <a href="#deroule">Comment ça se passe</a>
   </nav>
-  <a class="tel" href="#devis" data-lien-tel aria-label="Appeler" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.8a12 12 0 0 0 5.700 5.700L16 13l5 2v4a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3z"/></svg><span></span></a>
-  <a class="bouton" href="#devis"><span class="long">Demander un devis</span><span class="court">Devis</span></a>
+  <a class="tel" href="#devis" data-lien-tel aria-label="Appeler" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.800a12 12 0 0 0 5.700 5.700L16 13l5 2v4a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3z"/></svg><span></span></a>
+  <a class="bouton" href="#devis">Lui écrire</a>
 </header>
 <main>
 
 <section class="accueil" id="accueil">
   <div class="faience" data-pose aria-hidden="true"><canvas></canvas></div>
   <div class="accueil-texte">
-    <h1>Regardez <br>les angles.</h1>
-    <p>C’est là qu’un chantier se juge. Rénovation de salles de bains et d’appartements à <span data-e="zone">Paris et en <span class="nb">Île-de-France</span></span>&nbsp;: marbre, carrelage, meubles, lumière.</p>
-    <div class="actions"><a class="bouton" href="#devis">Demander un devis</a><a class="lien" href="#realisations">Voir les chantiers</a></div>
+    <h1>On vous a <br>parlé de&nbsp;lui.</h1>
+    <div class="suite">
+      <p><span data-e="prenom">Il</span> a créé son entreprise et refait des salles de bains, des cuisines, des appartements, à <span data-e="zone">Paris et en <span class="nb">Île-de-France</span></span>. Gants aux mains, même pour la photo.</p>
+      <div class="actions"><a class="bouton" href="#devis">Lui écrire</a><a class="lien" href="#realisations">Voir ses chantiers</a></div>
+    </div>
   </div>
-  <figure class="accueil-photo">
-    <button class="photo" type="button"><img src="photos/marbre-vert-fenetre-800.webp" srcset="photos/marbre-vert-fenetre-480.webp 480w, photos/marbre-vert-fenetre-800.webp 800w, photos/marbre-vert-fenetre-1015.webp 1015w" sizes="(max-width:680px) 84vw, (max-width:1080px) 46vw, 42vw" width="1015" height="1170" alt="Douche en marbre veiné de vert, à côté d’une haute fenêtre sur des toits en zinc : le marbre habille les murs, l’allège et le sol." data-nom="marbre-vert-fenetre" data-grand="photos/marbre-vert-fenetre-1015.webp" fetchpriority="high" decoding="async"></button>
-    <span class="loupe" aria-hidden="true"></span>
+  <figure class="miroir">
+    <button class="photo" type="button"><img src="photos/portrait-miroir-804.webp" srcset="photos/portrait-miroir-480.webp 480w, photos/portrait-miroir-804.webp 804w" sizes="(max-width:820px) min(92vw, 500px), 35vw" width="804" height="1272" alt="L’artisan sourit dans le miroir d’une salle de bains en marbre vert, entre deux appliques allumées." data-nom="portrait-miroir" data-grand="photos/portrait-miroir-804.webp" fetchpriority="high" decoding="async"></button>
+    <figcaption>Dans le miroir, c’est lui.</figcaption>
   </figure>
 </section>
+<script>
+/* Un lien peut porter le prénom de la personne qui l'envoie (…/#de=Camille). Il reste après le « # » : aucun serveur ne le reçoit. */
+const propre = s => (s || "").normalize("NFC").replace(/['`´]/g, "’").replace(/&/g, " et ").replace(/[^\p{L}\p{M}’ .-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 24).replace(/[ .’-]+$/, "");
+const majuscule = s => s && s[0].toLocaleUpperCase("fr") + s.slice(1);
+const phrase = nom => `${nom || "On"} vous ${/^les |.\bet\b./i.test(nom) ? "ont" : "a"} parlé de\u00a0lui.`;   // « Camille vous a… », « Camille et Paul vous ont… »
+const lireAdresse = () => new URLSearchParams(location.hash.slice(1).replace(/^photo-/, "photo="));
+const titre = document.querySelector("h1"), titreNeutre = titre.innerHTML;
+const ajusteTitre = () => { let k = 1; do titre.style.setProperty("--k", k.toFixed(2)); while (titre.scrollWidth > titre.clientWidth + 1 && (k -= .04) > .4); };
+const accueille = () => {
+  const lu = lireAdresse().get("de") || "", nom = propre(lu) === lu.normalize("NFC").trim() ? majuscule(propre(lu)) : "";   // autre chose qu'un prénom : on l'ignore
+  titre.classList.toggle("nomme", !!nom); if (nom) titre.textContent = phrase(nom); else titre.innerHTML = titreNeutre;
+  ajusteTitre(); return nom;
+};
+accueille();
+</script>
 <script>
 /* Le mur de faïence. Chaque carreau est légèrement incliné et bombé, comme un carreau fait main : le reflet
    d'une fenêtre s'y brise différemment d'un carreau à l'autre et suit la souris, ou le défilement au doigt.
@@ -385,24 +457,29 @@ void main(){
 </script>
 
 <section id="realisations" aria-labelledby="t-real">
-  <div class="tete"><h2 id="t-real">Des <span class="nb">salles de bains,</span> surtout. Et les pièces autour.</h2><p>Sept réalisations. Ouvrez une photo pour la voir en grand ou l’envoyer.</p></div>
+  <div class="tete"><h2 id="t-real">Regardez les angles.</h2><p>C’est là qu’un chantier se juge. <span class="doigt">Touchez une photo pour l’agrandir ou l’envoyer.</span><span class="souris">Passez sur une photo pour la voir de près, cliquez pour l’agrandir ou l’envoyer.</span></p></div>
 
-  <article class="rang r1">
+  <article class="projet p1">
     <div class="note n-pale"><h3>Marbre vert sous les toits</h3><p>Le même marbre au sol, dans la douche et sous la fenêtre. Le meuble est en bois cannelé, la robinetterie et le <span class="nb">sèche-serviettes</span> ont une finition laiton.</p></div>
-    <div class="b"><button class="photo" type="button"><img src="photos/marbre-vert-douche-800.webp" srcset="photos/marbre-vert-douche-480.webp 480w, photos/marbre-vert-douche-800.webp 800w" sizes="(max-width:680px) 100vw, (max-width:1080px) 33vw, 25vw" width="800" height="1067" alt="Douche à l’italienne habillée de marbre veiné de vert, paroi en verre et colonne de douche finition laiton." data-nom="marbre-vert-douche" data-grand="photos/marbre-vert-douche-800.webp" loading="lazy" decoding="async"></button></div>
-    <div class="c"><button class="photo" type="button"><img src="photos/marbre-vert-vasque-800.webp" srcset="photos/marbre-vert-vasque-480.webp 480w, photos/marbre-vert-vasque-800.webp 800w, photos/marbre-vert-vasque-950.webp 950w" sizes="(max-width:680px) 100vw, (max-width:1080px) 67vw, 49vw" width="950" height="630" alt="La même salle de bains : plan vasque en marbre, meuble en bois cannelé, sèche-serviettes laiton et fenêtre reflétée dans le sol." data-nom="marbre-vert-vasque" data-grand="photos/marbre-vert-vasque-950.webp" loading="lazy" decoding="async"></button></div>
+    <div class="bande">
+      <div class="a"><button class="photo" type="button"><img src="photos/marbre-vert-fenetre-800.webp" srcset="photos/marbre-vert-fenetre-480.webp 480w, photos/marbre-vert-fenetre-800.webp 800w, photos/marbre-vert-fenetre-1015.webp 1015w" sizes="(max-width:1080px) min(82vw, 420px), 39vw" width="1015" height="1170" alt="Douche en marbre veiné de vert, à côté d’une haute fenêtre sur des toits en zinc : le marbre habille les murs, l’allège et le sol." data-nom="marbre-vert-fenetre" data-grand="photos/marbre-vert-fenetre-1015.webp" loading="lazy" decoding="async"></button></div>
+      <div class="b"><button class="photo" type="button"><img src="photos/marbre-vert-vasque-800.webp" srcset="photos/marbre-vert-vasque-480.webp 480w, photos/marbre-vert-vasque-800.webp 800w, photos/marbre-vert-vasque-950.webp 950w" sizes="(max-width:1080px) 640px, 41vw" width="950" height="630" alt="La même salle de bains : plan vasque en marbre, meuble en bois cannelé, sèche-serviettes laiton et fenêtre reflétée dans le sol." data-nom="marbre-vert-vasque" data-grand="photos/marbre-vert-vasque-950.webp" loading="lazy" decoding="async"></button></div>
+      <div class="c"><button class="photo" type="button"><img src="photos/marbre-vert-douche-800.webp" srcset="photos/marbre-vert-douche-480.webp 480w, photos/marbre-vert-douche-800.webp 800w" sizes="(max-width:1080px) min(82vw, 420px), 21vw" width="800" height="1067" alt="Douche à l’italienne habillée de marbre veiné de vert, paroi en verre et colonne de douche finition laiton." data-nom="marbre-vert-douche" data-grand="photos/marbre-vert-douche-800.webp" loading="lazy" decoding="async"></button></div>
+    </div>
   </article>
 
-  <article class="rang r2">
-    <div class="a"><button class="photo" type="button"><img src="photos/baignoire-verte-731.webp" srcset="photos/baignoire-verte-480.webp 480w, photos/baignoire-verte-731.webp 731w" sizes="(max-width:680px) 100vw, (max-width:1080px) 48vw, 32vw" width="731" height="1290" alt="Baignoire sous une haute fenêtre, habillée de carreaux verts devant et sur les trois murs." data-nom="baignoire-verte" data-grand="photos/baignoire-verte-731.webp" loading="lazy" decoding="async"></button></div>
-    <div class="b"><button class="photo" type="button"><img src="photos/baignoire-frise-800.webp" srcset="photos/baignoire-frise-480.webp 480w, photos/baignoire-frise-800.webp 800w, photos/baignoire-frise-1114.webp 1114w" sizes="(max-width:680px) 50vw, (max-width:1080px) 52vw, 41vw" width="1114" height="960" alt="Baignoire encadrée de carreaux émaillés verts posés debout, sous une frise horizontale." data-nom="baignoire-frise" data-grand="photos/baignoire-frise-1114.webp" loading="lazy" decoding="async"></button></div>
-    <div class="b"><button class="photo" type="button"><img src="photos/baignoire-robinets-800.webp" srcset="photos/baignoire-robinets-480.webp 480w, photos/baignoire-robinets-800.webp 800w, photos/baignoire-robinets-920.webp 920w" sizes="(max-width:680px) 50vw, (max-width:1080px) 52vw, 41vw" width="920" height="504" alt="Robinetterie chromée posée sur une tablette en marbre, devant les carreaux verts." data-nom="baignoire-robinets" data-grand="photos/baignoire-robinets-920.webp" loading="lazy" decoding="async"></button></div>
+  <article class="projet p2">
     <div class="note n-anis"><h3>Baignoire et carreaux verts</h3><p>Carreaux émaillés posés debout, frise couchée en tête, tablette en marbre assortie. Le même vert habille le devant de la baignoire.</p></div>
+    <div class="bande">
+      <div class="a"><button class="photo" type="button"><img src="photos/baignoire-verte-731.webp" srcset="photos/baignoire-verte-480.webp 480w, photos/baignoire-verte-731.webp 731w" sizes="(max-width:1080px) min(82vw, 420px), 32vw" width="731" height="1290" alt="Baignoire sous une haute fenêtre, habillée de carreaux verts devant et sur les trois murs." data-nom="baignoire-verte" data-grand="photos/baignoire-verte-731.webp" loading="lazy" decoding="async"></button></div>
+      <div class="b"><button class="photo" type="button"><img src="photos/baignoire-frise-800.webp" srcset="photos/baignoire-frise-480.webp 480w, photos/baignoire-frise-800.webp 800w, photos/baignoire-frise-1114.webp 1114w" sizes="(max-width:1080px) min(94vw, 490px), 27vw" width="1114" height="960" alt="Baignoire encadrée de carreaux émaillés verts posés debout, sous une frise horizontale." data-nom="baignoire-frise" data-grand="photos/baignoire-frise-1114.webp" loading="lazy" decoding="async"></button></div>
+      <div class="c"><button class="photo" type="button"><img src="photos/baignoire-robinets-800.webp" srcset="photos/baignoire-robinets-480.webp 480w, photos/baignoire-robinets-800.webp 800w, photos/baignoire-robinets-920.webp 920w" sizes="(max-width:1080px) min(150vw, 760px), 43vw" width="920" height="504" alt="Robinetterie chromée posée sur une tablette en marbre, devant les carreaux verts." data-nom="baignoire-robinets" data-grand="photos/baignoire-robinets-920.webp" loading="lazy" decoding="async"></button></div>
+    </div>
   </article>
 
   <article class="nuit">
     <div class="nuit-texte"><h3>Le même meuble, à trois moments du chantier</h3><p>Trois photos prises au même endroit. Sur la plus grande, faites glisser la barre pour comparer.</p></div>
-    <div class="pierre"><button class="photo" type="button"><img src="photos/vasque-pierre-800.webp" srcset="photos/vasque-pierre-480.webp 480w, photos/vasque-pierre-800.webp 800w, photos/vasque-pierre-1200.webp 1200w, photos/vasque-pierre-1500.webp 1500w" sizes="(max-width:680px) 100vw, 42vw" width="1500" height="1125" alt="Meuble vasque en construction : grandes plaques veinées tenues par du ruban adhésif, niche ouverte et perçages pour la vasque." data-nom="vasque-pierre" data-grand="photos/vasque-pierre-1500.webp" loading="lazy" decoding="async"></button></div>
+    <div class="pierre"><button class="photo" type="button"><img src="photos/vasque-pierre-800.webp" srcset="photos/vasque-pierre-480.webp 480w, photos/vasque-pierre-800.webp 800w, photos/vasque-pierre-1200.webp 1200w, photos/vasque-pierre-1500.webp 1500w" sizes="(max-width:680px) 54vw, 42vw" width="1500" height="1125" alt="Meuble vasque en construction : grandes plaques veinées tenues par du ruban adhésif, niche ouverte et perçages pour la vasque." data-nom="vasque-pierre" data-grand="photos/vasque-pierre-1500.webp" loading="lazy" decoding="async"></button></div>
     <p class="cote"><strong>Les plaques.</strong> Collées, et tenues au ruban le temps que ça prenne. Une seule veine descend du mur, traverse la niche et finit sur le bord du plan.</p>
     <div class="avap" id="avap">
       <img class="av" src="photos/vasque-pendant-800.webp" srcset="photos/vasque-pendant-480.webp 480w, photos/vasque-pendant-800.webp 800w, photos/vasque-pendant-1198.webp 1198w" sizes="(max-width:680px) 100vw, 44vw" width="1198" height="1678" alt="Pendant le chantier : meuble vasque éclairé, bord du plan protégé par du carton, escabeau dans le miroir." data-nom="vasque-pendant" data-grand="photos/vasque-pendant-1198.webp" loading="lazy" decoding="async">
@@ -414,104 +491,122 @@ void main(){
     <div class="cotes"><p class="cote"><strong>La lumière.</strong> Miroirs, tiroirs et éclairage en place. Le carton protège encore le plan et le sol.</p><p class="cote"><strong>La livraison.</strong> Protections retirées, parquet découvert.</p></div>
   </article>
 
-  <article class="rang r4">
-    <div class="b"><button class="photo" type="button"><img src="photos/douche-ciel-800.webp" srcset="photos/douche-ciel-480.webp 480w, photos/douche-ciel-800.webp 800w, photos/douche-ciel-1200.webp 1200w, photos/douche-ciel-1500.webp 1500w" sizes="(max-width:1080px) 50vw, 37vw" width="1500" height="1960" alt="Plafond de douche habillé de grandes plaques veinées, bordé d’une lumière indirecte, avec une pomme de douche carrée." data-nom="douche-ciel" data-grand="photos/douche-ciel-1500.webp" loading="lazy" decoding="async"></button></div>
-    <div class="b"><button class="photo" type="button"><img src="photos/douche-banc-800.webp" srcset="photos/douche-banc-480.webp 480w, photos/douche-banc-800.webp 800w, photos/douche-banc-1200.webp 1200w, photos/douche-banc-1500.webp 1500w" sizes="(max-width:1080px) 50vw, 37vw" width="1500" height="1960" alt="Douche claire à grandes plaques veinées, avec un banc suspendu et un caniveau au fond." data-nom="douche-banc" data-grand="photos/douche-banc-1500.webp" loading="lazy" decoding="async"></button></div>
-    <div class="note n-pale"><h3>Une douche, du banc au plafond</h3><p>Le caniveau passe sous le banc, le plafond reprend les plaques des murs, et la lumière fait le tour sans qu’on voie d’où elle vient.</p></div>
+  <article class="projet p5">
+    <div class="note n-pale"><h3>Le même sol, de la cuisine à la douche</h3><p>Cuisine, couloir, toilettes, salle de douche&nbsp;: dans tout l’appartement, le même carrelage veiné passe d’une pièce à l’autre. Du blanc jusqu’au plafond, du bois pour les plans, et un trait de lumière sous le plan de travail.</p></div>
+    <div class="bande">
+      <div class="a"><button class="photo" type="button"><img src="photos/appart-cuisine-800.webp" srcset="photos/appart-cuisine-480.webp 480w, photos/appart-cuisine-800.webp 800w, photos/appart-cuisine-1181.webp 1181w" sizes="(max-width:1080px) min(86vw, 440px), 34vw" width="1181" height="1546" alt="Cuisine blanche montée jusqu’au plafond : un trait de lumière court sous le plan de travail en bois et se reflète dans le carrelage brillant." data-nom="appart-cuisine" data-grand="photos/appart-cuisine-1181.webp" loading="lazy" decoding="async"></button></div>
+      <div class="b"><button class="photo" type="button"><img src="photos/appart-plan-800.webp" srcset="photos/appart-plan-480.webp 480w, photos/appart-plan-800.webp 800w, photos/appart-plan-1110.webp 1110w" sizes="(max-width:1080px) min(82vw, 420px), 31vw" width="1110" height="1600" alt="La même cuisine vue de face : four et micro-ondes encastrés, évier, crédence veinée assortie au sol." data-nom="appart-plan" data-grand="photos/appart-plan-1110.webp" loading="lazy" decoding="async"></button></div>
+      <div class="c"><button class="photo" type="button"><img src="photos/appart-douche-800.webp" srcset="photos/appart-douche-480.webp 480w, photos/appart-douche-800.webp 800w, photos/appart-douche-1029.webp 1029w" sizes="(max-width:1080px) min(88vw, 450px), 31vw" width="1029" height="1240" alt="Douche aux murs veinés d’ocre, avec une paroi en verre, une pomme de douche carrée et un sol en pente vers la bonde." data-nom="appart-douche" data-grand="photos/appart-douche-1029.webp" loading="lazy" decoding="async"></button></div>
+      <div class="d"><button class="photo" type="button"><img src="photos/appart-couloir-820.webp" srcset="photos/appart-couloir-480.webp 480w, photos/appart-couloir-820.webp 820w" sizes="(max-width:1080px) min(90vw, 460px), 31vw" width="820" height="962" alt="Couloir du même appartement : le carrelage veiné passe sous les portes et continue dans les pièces." data-nom="appart-couloir" data-grand="photos/appart-couloir-820.webp" loading="lazy" decoding="async"></button></div>
+      <div class="e"><button class="photo" type="button"><img src="photos/appart-vasque-800.webp" srcset="photos/appart-vasque-480.webp 480w, photos/appart-vasque-800.webp 800w, photos/appart-vasque-1142.webp 1142w" sizes="(max-width:1080px) min(110vw, 560px), 39vw" width="1142" height="1070" alt="Salle de douche : vasque blanche sur un plan en bois, étagères ouvertes et lave-linge glissé dessous." data-nom="appart-vasque" data-grand="photos/appart-vasque-1142.webp" loading="lazy" decoding="async"></button></div>
+    </div>
   </article>
 
-  <div class="rang r5">
-    <figure class="a"><button class="photo" type="button"><img src="photos/salle-eau-buanderie-800.webp" srcset="photos/salle-eau-buanderie-480.webp 480w, photos/salle-eau-buanderie-800.webp 800w, photos/salle-eau-buanderie-1080.webp 1080w" sizes="(max-width:680px) 100vw, (max-width:1080px) 54vw, 29vw" width="1080" height="1270" alt="Salle d’eau avec un plan en bois continu : vasque au milieu, lave-linge et sèche-linge glissés dessous." data-nom="salle-eau-buanderie" data-grand="photos/salle-eau-buanderie-1080.webp" loading="lazy" decoding="async"></button><figcaption><h3>Salle d’eau et buanderie</h3><p>Lave-linge et sèche-linge sous un seul plan, vasque au milieu.</p></figcaption></figure>
-    <figure class="b"><button class="photo" type="button"><img src="photos/estrade-eclairee-800.webp" srcset="photos/estrade-eclairee-480.webp 480w, photos/estrade-eclairee-800.webp 800w, photos/estrade-eclairee-910.webp 910w" sizes="(max-width:680px) 100vw, (max-width:1080px) 46vw, 25vw" width="910" height="1245" alt="Estrade grise suspendue devant une fenêtre à garde-corps en fer forgé, éclairée par-dessous au ras du parquet." data-nom="estrade-eclairee" data-grand="photos/estrade-eclairee-910.webp" loading="lazy" decoding="async"></button><figcaption><h3>Estrade éclairée</h3><p>Un plateau qui semble flotter <span class="nb">au-dessus</span> du parquet.</p></figcaption></figure>
-    <figure class="c"><button class="photo" type="button"><img src="photos/chambre-verriere-800.webp" srcset="photos/chambre-verriere-480.webp 480w, photos/chambre-verriere-800.webp 800w, photos/chambre-verriere-1200.webp 1200w, photos/chambre-verriere-1350.webp 1350w" sizes="(max-width:1080px) 100vw, 47vw" width="1350" height="902" alt="Chambre vue à travers une verrière à montants noirs, avec une tête de lit en lames de bois et des chevets intégrés." data-nom="chambre-verriere" data-grand="photos/chambre-verriere-1350.webp" loading="lazy" decoding="async"></button><figcaption><h3>Chambre derrière une verrière</h3><p>Cloison vitrée à montants noirs, tête de lit à lames avec ses chevets.</p></figcaption></figure>
+  <article class="projet p4">
+    <div class="note n-anis"><h3>Une douche, du banc au plafond</h3><p>Le caniveau passe sous le banc, le plafond reprend les plaques des murs, et la lumière fait le tour sans qu’on voie d’où elle vient.</p></div>
+    <div class="bande">
+      <div class="a"><button class="photo" type="button"><img src="photos/douche-ciel-800.webp" srcset="photos/douche-ciel-480.webp 480w, photos/douche-ciel-800.webp 800w, photos/douche-ciel-1200.webp 1200w, photos/douche-ciel-1500.webp 1500w" sizes="(max-width:1080px) min(86vw, 540px), 37vw" width="1500" height="1960" alt="Plafond de douche habillé de grandes plaques veinées, bordé d’une lumière indirecte, avec une pomme de douche carrée." data-nom="douche-ciel" data-grand="photos/douche-ciel-1500.webp" loading="lazy" decoding="async"></button></div>
+      <div class="b"><button class="photo" type="button"><img src="photos/douche-banc-800.webp" srcset="photos/douche-banc-480.webp 480w, photos/douche-banc-800.webp 800w, photos/douche-banc-1200.webp 1200w, photos/douche-banc-1500.webp 1500w" sizes="(max-width:1080px) min(86vw, 540px), 37vw" width="1500" height="1960" alt="Douche claire à grandes plaques veinées, avec un banc suspendu et un caniveau au fond." data-nom="douche-banc" data-grand="photos/douche-banc-1500.webp" loading="lazy" decoding="async"></button></div>
+    </div>
+  </article>
+
+  <div class="projet autour">
+    <h3 class="note n-mur">Et les pièces autour.</h3>
+    <div class="bande">
+      <figure><button class="photo" type="button"><img src="photos/salle-eau-buanderie-800.webp" srcset="photos/salle-eau-buanderie-480.webp 480w, photos/salle-eau-buanderie-800.webp 800w, photos/salle-eau-buanderie-1080.webp 1080w" sizes="(max-width:1080px) min(82vw, 420px), 29vw" width="1080" height="1270" alt="Salle d’eau avec un plan en bois continu : vasque au milieu, lave-linge et sèche-linge glissés dessous." data-nom="salle-eau-buanderie" data-grand="photos/salle-eau-buanderie-1080.webp" loading="lazy" decoding="async"></button><figcaption><h4>Salle d’eau et buanderie</h4><p>Lave-linge et sèche-linge sous un seul plan, vasque au milieu.</p></figcaption></figure>
+      <figure><button class="photo" type="button"><img src="photos/estrade-eclairee-800.webp" srcset="photos/estrade-eclairee-480.webp 480w, photos/estrade-eclairee-800.webp 800w, photos/estrade-eclairee-910.webp 910w" sizes="(max-width:1080px) min(82vw, 420px), 25vw" width="910" height="1245" alt="Estrade grise suspendue devant une fenêtre à garde-corps en fer forgé, éclairée par-dessous au ras du parquet." data-nom="estrade-eclairee" data-grand="photos/estrade-eclairee-910.webp" loading="lazy" decoding="async"></button><figcaption><h4>Estrade éclairée</h4><p>Un plateau qui semble flotter <span class="nb">au-dessus</span> du parquet.</p></figcaption></figure>
+      <figure><button class="photo" type="button"><img src="photos/chambre-verriere-800.webp" srcset="photos/chambre-verriere-480.webp 480w, photos/chambre-verriere-800.webp 800w, photos/chambre-verriere-1200.webp 1200w, photos/chambre-verriere-1350.webp 1350w" sizes="(max-width:1080px) min(124vw, 640px), 47vw" width="1350" height="902" alt="Chambre vue à travers une verrière à montants noirs, avec une tête de lit en lames de bois et des chevets intégrés." data-nom="chambre-verriere" data-grand="photos/chambre-verriere-1350.webp" loading="lazy" decoding="async"></button><figcaption><h4>Chambre derrière une verrière</h4><p>Cloison vitrée à montants noirs, tête de lit à lames avec ses chevets.</p></figcaption></figure>
+    </div>
   </div>
 </section>
 
 <section id="finitions" aria-labelledby="t-fin">
   <div class="tete"><h2 id="t-fin">Une finition se vérifie à trente centimètres.</h2><p>Six endroits où regarder, sur ces photos comme chez vous.</p></div>
   <div class="damier">
-    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-marbre-350.webp" width="350" height="350" alt="Angle d’un plan vasque : la veine passe du dessus au côté." data-nom="detail-marbre" data-grand="photos/detail-marbre-350.webp" data-vers="vasque-apres" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Veinage</h3><p>La veine passe du dessus au côté sans s’arrêter à l’arête.</p></div></article>
-    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-carrelage-350.webp" width="350" height="350" alt="Angle de deux murs carrelés de vert, joints et frise alignés." data-nom="detail-carrelage" data-grand="photos/detail-carrelage-350.webp" data-vers="baignoire-frise" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Carrelage</h3><p>La frise tourne avec le mur et les joints gardent le même écart.</p></div></article>
-    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-lumiere-370.webp" width="370" height="370" alt="Niche éclairée sous un miroir, source lumineuse cachée." data-nom="detail-lumiere" data-grand="photos/detail-lumiere-370.webp" data-vers="vasque-apres" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Lumière</h3><p>On voit l’éclairage, jamais le ruban.</p></div></article>
-    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-bois-360.webp" width="360" height="360" alt="Meuble en bois cannelé sous un plan en marbre." data-nom="detail-bois" data-grand="photos/detail-bois-360.webp" data-vers="marbre-vert-vasque" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Bois</h3><p>Les lames filent droit, du plan jusqu’au bas du meuble.</p></div></article>
-    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-douche-560.webp" srcset="photos/detail-douche-360.webp 360w, photos/detail-douche-560.webp 560w" sizes="(max-width:680px) 50vw, (max-width:1080px) 25vw, 17vw" width="560" height="560" alt="Caniveau de douche glissé sous un banc." data-nom="detail-douche" data-grand="photos/detail-douche-560.webp" data-vers="douche-banc" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Douche</h3><p>Le caniveau disparaît sous le banc et le sol reste d’un seul tenant.</p></div></article>
-    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-miroir-422.webp" width="422" height="422" alt="Bord d’un miroir découpé selon la pente du toit." data-nom="detail-miroir" data-grand="photos/detail-miroir-422.webp" data-vers="portrait-miroir" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Miroir</h3><p>Il est découpé à la pente du toit.</p></div></article>
+    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-marbre-500.webp" srcset="photos/detail-marbre-360.webp 360w, photos/detail-marbre-500.webp 500w" sizes="(max-width:680px) 58vw, (max-width:1080px) 25vw, 17vw" width="500" height="500" alt="Angle d’un plan vasque : la veine passe du dessus au côté." data-nom="detail-marbre" data-grand="photos/detail-marbre-500.webp" data-vers="vasque-apres" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Veinage</h3><p>La veine passe du dessus au côté sans s’arrêter à l’arête.</p></div></article>
+    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-carrelage-520.webp" srcset="photos/detail-carrelage-360.webp 360w, photos/detail-carrelage-520.webp 520w" sizes="(max-width:680px) 58vw, (max-width:1080px) 25vw, 17vw" width="520" height="520" alt="Angle de deux murs carrelés de vert, joints et frise alignés." data-nom="detail-carrelage" data-grand="photos/detail-carrelage-520.webp" data-vers="baignoire-frise" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Carrelage</h3><p>La frise tourne avec le mur et les joints gardent le même écart.</p></div></article>
+    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-lumiere-500.webp" srcset="photos/detail-lumiere-360.webp 360w, photos/detail-lumiere-500.webp 500w" sizes="(max-width:680px) 58vw, (max-width:1080px) 25vw, 17vw" width="500" height="500" alt="Niche éclairée sous un miroir, source lumineuse cachée." data-nom="detail-lumiere" data-grand="photos/detail-lumiere-500.webp" data-vers="vasque-apres" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Lumière</h3><p>On voit l’éclairage, jamais le ruban.</p></div></article>
+    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-pente-375.webp" width="375" height="375" alt="Sol de douche carrelé, coupé en diagonale depuis la bonde." data-nom="detail-pente" data-grand="photos/detail-pente-375.webp" data-vers="appart-douche" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Pente</h3><p>Les carreaux de la douche sont coupés en diagonale pour mener l’eau à la bonde.</p></div></article>
+    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-douche-560.webp" srcset="photos/detail-douche-360.webp 360w, photos/detail-douche-560.webp 560w" sizes="(max-width:680px) 58vw, (max-width:1080px) 25vw, 17vw" width="560" height="560" alt="Caniveau de douche glissé sous un banc." data-nom="detail-douche" data-grand="photos/detail-douche-560.webp" data-vers="douche-banc" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Caniveau</h3><p>Il disparaît sous le banc et le sol reste d’un seul tenant.</p></div></article>
+    <article class="carre"><div><button class="photo" type="button"><img src="photos/detail-miroir-500.webp" srcset="photos/detail-miroir-360.webp 360w, photos/detail-miroir-500.webp 500w" sizes="(max-width:680px) 58vw, (max-width:1080px) 25vw, 17vw" width="500" height="500" alt="Bord d’un miroir découpé selon la pente du toit." data-nom="detail-miroir" data-grand="photos/detail-miroir-500.webp" data-vers="portrait-miroir" loading="lazy" decoding="async"></button></div><div class="dit"><h3>Miroir</h3><p>Découpé à la pente du toit. Sa photo, en haut de la page, en garde la forme.</p></div></article>
   </div>
 </section>
 
-<section class="lui" id="deroule" aria-labelledby="t-lui">
-  <div class="portrait"><button class="photo" type="button"><img src="photos/portrait-miroir-865.webp" srcset="photos/portrait-miroir-480.webp 480w, photos/portrait-miroir-865.webp 865w" sizes="(max-width:680px) 100vw, 42vw" width="865" height="1252" alt="L’artisan sourit dans le miroir d’une salle de bains en marbre vert, entre deux appliques allumées." data-nom="portrait-miroir" data-grand="photos/portrait-miroir-865.webp" loading="lazy" decoding="async"></button></div>
-  <div class="texte">
-    <h2 id="t-lui">Dans le miroir, c’est lui.</h2>
-    <p><span data-e="prenom">Il</span> a créé son entreprise de rénovation et travaille sur les chantiers que vous venez de voir. Gants aux mains, même pour la photo.</p>
-    <h3>Comment se passe un chantier</h3>
-    <ol>
-      <li><div><strong>Vous envoyez quelques photos</strong><span>La pièce, la ville, ce que vous aimeriez changer. Le formulaire juste en dessous suffit.</span></div></li>
-      <li><div><strong>Visite et mesures</strong><span>On regarde la pièce ensemble&nbsp;: l’état des murs, les arrivées d’eau, l’accès à l’immeuble.</span></div></li>
-      <li><div><strong>Devis écrit</strong><span>Poste par poste, matériaux compris. Vous ajustez avant de signer.</span></div></li>
-      <li><div><strong>Travaux</strong><span>Sols couverts et arêtes sous carton, comme sur les photos prises en cours de route.</span></div></li>
-      <li><div><strong>Réception</strong><span>On fait le tour ensemble, angles compris, et on note ce qui reste à reprendre.</span></div></li>
-    </ol>
-  </div>
+<section class="etapes" id="deroule" aria-labelledby="t-der">
+  <h2 id="t-der">Comment ça se passe</h2>
+  <ol>
+    <li><strong>Vous lui écrivez</strong><span>La pièce, la ville, ce que vous aimeriez changer, et quelques photos.</span></li>
+    <li><strong>Visite et mesures</strong><span>Vous regardez la pièce ensemble&nbsp;: les murs, les arrivées d’eau, l’accès à l’immeuble.</span></li>
+    <li><strong>Devis écrit</strong><span>Poste par poste, matériaux compris. Vous ajustez avant de signer.</span></li>
+    <li><strong>Travaux</strong><span>Sols couverts et arêtes sous carton, comme sur les photos prises en cours de route.</span></li>
+    <li><strong>Réception</strong><span>Un tour de la pièce ensemble, angles compris. Ce qui reste à reprendre est noté.</span></li>
+  </ol>
 </section>
 
 <section class="devis" id="devis" aria-labelledby="t-devis">
   <div class="faience fixe" aria-hidden="true"><canvas></canvas></div>
-  <div class="panneau">
+  <form class="panneau" id="formulaire" autocomplete="on" novalidate>
     <div class="p-texte">
-      <h2 id="t-devis">Quelle pièce <span class="nb">voulez-vous</span> refaire&nbsp;?</h2>
-      <p>Quelques lignes suffisent. Ajoutez des photos dans la conversation&nbsp;: c’est ce qui aide le plus.</p>
+      <h2 id="t-devis">Écrivez-lui.</h2>
+      <p>Quelques lignes suffisent. Ajoutez des photos de la pièce dans la conversation&nbsp;: c’est ce qui aide le plus.</p>
       <div class="direct"><a href="#devis" data-lien-tel hidden></a><a href="#devis" data-lien-mail hidden></a></div>
       <p class="gages" id="gages" hidden></p>
-      <div class="bulle"><b>Votre message</b><p id="apercu">Bonjour, je voudrais refaire une salle de bains.</p></div>
     </div>
-    <form id="formulaire" autocomplete="on" novalidate>
-      <fieldset><legend>La pièce</legend><div class="choix">
+    <div class="champs">
+      <fieldset><legend>Vous voudriez refaire</legend><div class="choix">
         <label><input type="radio" id="p1" name="piece" value="une salle de bains" checked>Salle de bains</label>
-        <label><input type="radio" id="p2" name="piece" value="une douche">Douche</label>
-        <label><input type="radio" id="p3" name="piece" value="un appartement entier">Appartement</label>
-        <label><input type="radio" id="p4" name="piece" value="une autre pièce">Autre pièce</label>
+        <label><input type="radio" id="p2" name="piece" value="une cuisine">Cuisine</label>
+        <label><input type="radio" id="p3" name="piece" value="une douche">Douche</label>
+        <label><input type="radio" id="p4" name="piece" value="un appartement entier">Appartement</label>
+        <label><input type="radio" id="p5" name="piece" value="une autre pièce">Autre pièce</label>
       </div></fieldset>
       <div><label class="t" for="lieu">Où se trouve le chantier&nbsp;?</label><input type="text" id="lieu" name="lieu" autocomplete="address-level2" placeholder="Paris 11e, Montreuil…"></div>
-      <div><label class="t" for="projet">Ce que vous avez en tête</label><textarea id="projet" name="projet" placeholder="Remplacer la baignoire par une douche, refaire le carrelage…"></textarea></div>
-      <div><label class="t" for="part">Qui vous a donné l’adresse&nbsp;?</label><input type="text" id="part" name="part" autocomplete="off" placeholder="Camille, un voisin…"></div>
-      <div class="demi"><label class="t" for="nom">Votre nom</label><input type="text" id="nom" name="nom" autocomplete="name"></div>
-      <div class="demi"><label class="t" for="tel">Votre téléphone</label><input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel"></div>
+      <div class="large"><label class="t" for="projet">Ce que vous avez en tête</label><textarea id="projet" name="projet" placeholder="Remplacer la baignoire par une douche, refaire le carrelage…"></textarea></div>
+      <div class="demi"><label class="t" for="part">Qui vous a donné l’adresse&nbsp;?</label><input type="text" id="part" name="part" autocomplete="off" placeholder="Camille, un voisin…"></div>
+      <div class="demi"><label class="t" for="prenom">Votre prénom</label><input type="text" id="prenom" name="prenom" autocomplete="given-name"></div>
+    </div>
+    <div class="bulle"><b>Votre message</b><p id="apercu">Bonjour, je voudrais refaire une salle de bains.</p></div>
+    <div class="envoi-bloc">
+      <p class="relais" id="relais">Son numéro n’est pas encore sur le site. Envoyez ce message à la personne qui vous a donné l’adresse&nbsp;: elle le lui fera suivre.</p>
       <div class="envoi">
-        <a class="bouton" id="b-wa" href="https://wa.me/" target="_blank" rel="noopener">Continuer sur WhatsApp</a>
-        <a class="bouton clair" id="b-mail" href="mailto:">Continuer par e-mail</a>
+        <a class="bouton" id="b-wa" href="https://wa.me/" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+        <a class="bouton clair" id="b-mail" href="mailto:" hidden>Envoyer par e-mail</a>
         <button class="lien" type="button" id="b-copie">Copier le message</button>
       </div>
       <p class="etat" id="etat" role="status"></p>
-    </form>
-  </div>
+    </div>
+  </form>
 </section>
 
 <section class="passe" id="passer" aria-labelledby="t-passe">
   <div class="passe-texte">
     <h2 id="t-passe">Faites passer l’adresse.</h2>
-    <p>Elle se donne de bouche à oreille. Quelqu’un près de vous refait sa salle de bains&nbsp;? <span class="nb">Envoyez-lui</span> le site, ou <span class="nb">faites-lui</span> scanner ces carreaux.</p>
+    <p>Elle se donne de bouche à oreille. Quelqu’un près de vous a des travaux à faire&nbsp;? <span class="nb">Envoyez-lui</span> le site, ou <span class="nb">faites-lui</span> scanner ces carreaux.</p>
+    <div class="prenom"><label class="t" for="passeur">Votre prénom, si vous voulez</label><input type="text" id="passeur" name="passeur" autocomplete="given-name" maxlength="24"></div>
+    <p class="lira">En ouvrant votre lien, on lira&nbsp;: <strong id="lira">On vous a parlé de&nbsp;lui.</strong></p>
     <div class="envoi">
       <a class="bouton" id="b-passe" href="https://wa.me/?text=https%3A%2F%2Fraphael04c.github.io%2Frenovation%2F" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
       <button class="lien" type="button" id="b-adresse">Copier l’adresse</button>
     </div>
     <p class="etat" id="etat-passe" role="status"></p>
   </div>
-  <div class="mur-code"><svg viewBox="-4 -4 37 37" role="img" aria-label="Code à scanner avec un téléphone : il ouvre ce site"><defs><pattern id="mc" width="9" height="9" patternUnits="userSpaceOnUse"><path fill="#fbfcf9" d="M0 0h9v9H0z"/><path fill="#f5f7ef" d="M0 0h1v1h-1zM5 0h1v1h-1zM7 0h1v1h-1zM7 2h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM1 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1z"/><path fill="#f0f3e8" d="M1 0h1v1h-1zM2 0h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM5 2h1v1h-1zM6 3h1v1h-1zM6 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM8 5h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM1 8h1v1h-1zM8 8h1v1h-1z"/></pattern><pattern id="jc" width="1" height="1" patternUnits="userSpaceOnUse"><path fill="#e2e8d7" d="M0 0h1v.07H0zM0 0h.07v1H0z"/></pattern><linearGradient id="rv" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".07"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient><pattern id="jv" width="1" height="1" patternUnits="userSpaceOnUse"><path fill="url(#rv)" d="M0 0h1v1H0z"/><path fill="#43593a" d="M0 0h1v.08H0zM0 0h.08v1H0z"/></pattern></defs><path fill="url(#mc)" d="M-63-45h162v117h-162z"/><path fill="url(#jc)" d="M-63-45h162v117h-162z"/><path fill="#334a27" d="M0 0h1v1h-1zM3 0h1v1h-1zM6 0h1v1h-1zM13 0h3v1h-3zM19 0h1v1h-1zM26 0h2v1h-2zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h1v1h-1zM13 1h1v1h-1zM22 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM10 2h3v1h-3zM18 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM2 3h2v1h-2zM6 3h1v1h-1zM11 3h2v1h-2zM16 3h1v1h-1zM18 3h2v1h-2zM24 3h3v1h-3zM28 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h2v1h-2zM19 4h1v1h-1zM22 4h1v1h-1zM26 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM15 5h1v1h-1zM17 5h2v1h-2zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM8 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM22 6h2v1h-2zM26 6h1v1h-1zM11 7h1v1h-1zM13 7h2v1h-2zM17 7h1v1h-1zM19 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM12 8h2v1h-2zM20 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM20 9h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM18 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM0 11h1v1h-1zM20 11h1v1h-1zM0 12h1v1h-1zM6 12h1v1h-1zM11 12h1v1h-1zM20 12h1v1h-1zM25 12h1v1h-1zM28 12h1v1h-1zM1 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM16 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM1 14h2v1h-2zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM17 14h1v1h-1zM24 14h1v1h-1zM27 14h2v1h-2zM2 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM5 16h2v1h-2zM9 16h2v1h-2zM15 16h3v1h-3zM20 16h1v1h-1zM23 16h1v1h-1zM27 16h2v1h-2zM1 17h1v1h-1zM4 17h1v1h-1zM9 17h2v1h-2zM12 17h1v1h-1zM16 17h1v1h-1zM0 18h1v1h-1zM2 18h2v1h-2zM6 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM28 18h1v1h-1zM7 19h1v1h-1zM12 19h2v1h-2zM18 19h1v1h-1zM0 20h1v1h-1zM6 20h1v1h-1zM15 20h1v1h-1zM23 20h1v1h-1zM9 21h3v1h-3zM20 21h1v1h-1zM24 21h1v1h-1zM27 21h1v1h-1zM0 22h2v1h-2zM3 22h2v1h-2zM12 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM22 22h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM16 23h1v1h-1zM25 23h1v1h-1zM3 24h1v1h-1zM8 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1zM0 25h1v1h-1zM2 25h2v1h-2zM11 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM24 25h1v1h-1zM27 25h2v1h-2zM0 26h1v1h-1zM3 26h2v1h-2zM8 26h1v1h-1zM13 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM23 26h2v1h-2zM28 26h1v1h-1zM0 27h1v1h-1zM21 27h1v1h-1zM0 28h2v1h-2zM3 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM17 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM27 28h2v1h-2z"/><path fill="#3a532e" d="M1 0h1v1h-1zM4 0h2v1h-2zM9 0h3v1h-3zM18 0h1v1h-1zM24 0h2v1h-2zM28 0h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM28 1h1v1h-1zM9 2h1v1h-1zM22 2h1v1h-1zM14 3h2v1h-2zM22 3h1v1h-1zM0 4h1v1h-1zM3 4h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM14 5h1v1h-1zM19 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM10 6h1v1h-1zM24 6h1v1h-1zM9 7h1v1h-1zM18 7h1v1h-1zM2 8h1v1h-1zM11 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM17 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM16 10h1v1h-1zM22 10h1v1h-1zM26 10h1v1h-1zM9 11h2v1h-2zM12 11h2v1h-2zM16 11h1v1h-1zM23 11h1v1h-1zM1 12h1v1h-1zM4 12h2v1h-2zM8 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM18 12h1v1h-1zM21 12h2v1h-2zM0 13h1v1h-1zM3 13h1v1h-1zM9 13h1v1h-1zM20 13h1v1h-1zM0 14h1v1h-1zM7 14h1v1h-1zM12 14h1v1h-1zM25 14h1v1h-1zM16 15h1v1h-1zM7 16h1v1h-1zM21 16h2v1h-2zM25 16h1v1h-1zM13 17h1v1h-1zM21 17h2v1h-2zM28 17h1v1h-1zM11 18h1v1h-1zM21 18h1v1h-1zM23 18h2v1h-2zM27 18h1v1h-1zM1 19h1v1h-1zM10 19h1v1h-1zM16 19h1v1h-1zM21 19h1v1h-1zM25 19h1v1h-1zM4 20h1v1h-1zM7 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM21 20h2v1h-2zM16 21h1v1h-1zM19 21h1v1h-1zM28 21h1v1h-1zM2 22h1v1h-1zM5 22h2v1h-2zM10 22h1v1h-1zM20 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM6 24h1v1h-1zM11 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 25h1v1h-1zM26 25h1v1h-1zM2 26h1v1h-1zM6 26h1v1h-1zM10 26h1v1h-1zM16 26h1v1h-1zM20 26h1v1h-1zM25 26h1v1h-1zM6 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM18 27h1v1h-1zM23 27h1v1h-1zM10 28h1v1h-1zM20 28h1v1h-1zM25 28h1v1h-1z"/><path fill="#2c4021" d="M2 0h1v1h-1zM17 0h1v1h-1zM22 0h2v1h-2zM15 1h1v1h-1zM3 2h2v1h-2zM6 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM9 3h1v1h-1zM20 3h1v1h-1zM24 4h2v1h-2zM28 4h1v1h-1zM11 5h1v1h-1zM16 5h1v1h-1zM6 6h1v1h-1zM12 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM25 6h1v1h-1zM27 6h2v1h-2zM15 7h1v1h-1zM0 8h1v1h-1zM17 8h1v1h-1zM24 8h1v1h-1zM22 9h1v1h-1zM25 9h1v1h-1zM13 10h1v1h-1zM17 10h1v1h-1zM28 10h1v1h-1zM11 11h1v1h-1zM17 11h1v1h-1zM24 11h1v1h-1zM27 11h1v1h-1zM2 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM27 12h1v1h-1zM21 13h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM20 14h3v1h-3zM13 15h2v1h-2zM17 15h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM19 16h1v1h-1zM8 17h1v1h-1zM25 17h2v1h-2zM3 19h1v1h-1zM9 19h1v1h-1zM17 19h1v1h-1zM23 19h1v1h-1zM27 19h1v1h-1zM10 20h1v1h-1zM16 20h2v1h-2zM20 20h1v1h-1zM24 20h1v1h-1zM8 21h1v1h-1zM26 21h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM28 22h1v1h-1zM12 23h1v1h-1zM15 23h1v1h-1zM17 23h2v1h-2zM4 24h1v1h-1zM10 24h1v1h-1zM22 24h2v1h-2zM4 25h1v1h-1zM6 25h1v1h-1zM23 25h1v1h-1zM17 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM2 28h1v1h-1zM4 28h2v1h-2zM14 28h1v1h-1z"/><path fill="url(#jv)" d="M0 0h7v1h-7zM9 0h3v1h-3zM13 0h3v1h-3zM17 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h1v1h-1zM11 3h2v1h-2zM14 3h3v1h-3zM18 3h3v1h-3zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM13 4h3v1h-3zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM11 5h1v1h-1zM14 5h7v1h-7zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h3v1h-3zM17 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM11 8h3v1h-3zM16 8h2v1h-2zM19 8h2v1h-2zM24 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h2v1h-2zM20 9h3v1h-3zM25 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h2v1h-2zM16 10h3v1h-3zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h3v1h-3zM0 11h1v1h-1zM9 11h5v1h-5zM16 11h2v1h-2zM20 11h1v1h-1zM23 11h2v1h-2zM27 11h1v1h-1zM0 12h3v1h-3zM4 12h3v1h-3zM8 12h1v1h-1zM10 12h2v1h-2zM13 12h2v1h-2zM17 12h2v1h-2zM20 12h3v1h-3zM25 12h1v1h-1zM27 12h2v1h-2zM0 13h2v1h-2zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM16 13h1v1h-1zM20 13h3v1h-3zM25 13h1v1h-1zM28 13h1v1h-1zM0 14h3v1h-3zM6 14h2v1h-2zM9 14h5v1h-5zM17 14h1v1h-1zM20 14h3v1h-3zM24 14h2v1h-2zM27 14h2v1h-2zM2 15h1v1h-1zM13 15h2v1h-2zM16 15h2v1h-2zM20 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM5 16h3v1h-3zM9 16h2v1h-2zM12 16h1v1h-1zM14 16h4v1h-4zM19 16h5v1h-5zM25 16h1v1h-1zM27 16h2v1h-2zM1 17h1v1h-1zM4 17h1v1h-1zM8 17h3v1h-3zM12 17h2v1h-2zM16 17h1v1h-1zM21 17h2v1h-2zM25 17h2v1h-2zM28 17h1v1h-1zM0 18h1v1h-1zM2 18h2v1h-2zM6 18h1v1h-1zM10 18h2v1h-2zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM23 18h2v1h-2zM27 18h2v1h-2zM1 19h1v1h-1zM3 19h1v1h-1zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h2v1h-2zM16 19h3v1h-3zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM4 20h1v1h-1zM6 20h2v1h-2zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h4v1h-4zM20 20h5v1h-5zM8 21h4v1h-4zM16 21h1v1h-1zM19 21h2v1h-2zM24 21h1v1h-1zM26 21h3v1h-3zM0 22h7v1h-7zM9 22h5v1h-5zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM15 23h4v1h-4zM20 23h1v1h-1zM24 23h2v1h-2zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h2v1h-2zM16 24h3v1h-3zM20 24h5v1h-5zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM11 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h2v1h-2zM26 25h3v1h-3zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM16 26h2v1h-2zM19 26h3v1h-3zM23 26h3v1h-3zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM17 27h2v1h-2zM20 27h2v1h-2zM23 27h2v1h-2zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h1v1h-1zM10 28h2v1h-2zM13 28h2v1h-2zM17 28h1v1h-1zM20 28h1v1h-1zM22 28h1v1h-1zM24 28h2v1h-2zM27 28h2v1h-2z"/></svg></div>
+  <div class="mur-code"><svg viewBox="-4 -4 37 37" role="img" aria-label="Code à scanner avec un téléphone : il ouvre ce site"><defs><pattern id="mc" width="9" height="9" patternUnits="userSpaceOnUse"><path fill="#fbfcf9" d="M0 0h9v9H0z"/><path fill="#f5f7ef" d="M0 0h1v1h-1zM5 0h1v1h-1zM7 0h1v1h-1zM7 2h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM0 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM1 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1z"/><path fill="#f0f3e8" d="M1 0h1v1h-1zM2 0h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM5 2h1v1h-1zM6 3h1v1h-1zM6 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM8 5h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM1 8h1v1h-1zM8 8h1v1h-1z"/></pattern><pattern id="jc" width="1" height="1" patternUnits="userSpaceOnUse"><path fill="#e2e8d7" d="M0 0h1v.07H0zM0 0h.07v1H0z"/></pattern><linearGradient id="rv" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".05"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient><pattern id="jv" width="1" height="1" patternUnits="userSpaceOnUse"><path fill="url(#rv)" d="M0 0h1v1H0z"/><path fill="#3e5434" d="M0 0h1v.08H0zM0 0h.08v1H0z"/></pattern></defs><path fill="url(#mc)" d="M-63-45h162v117h-162z"/><path fill="url(#jc)" d="M-63-45h162v117h-162z"/><path fill="#334a27" d="M0 0h1v1h-1zM3 0h1v1h-1zM6 0h1v1h-1zM13 0h3v1h-3zM19 0h1v1h-1zM26 0h2v1h-2zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h1v1h-1zM13 1h1v1h-1zM22 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM10 2h3v1h-3zM18 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM2 3h2v1h-2zM6 3h1v1h-1zM11 3h2v1h-2zM16 3h1v1h-1zM18 3h2v1h-2zM24 3h3v1h-3zM28 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h2v1h-2zM19 4h1v1h-1zM22 4h1v1h-1zM26 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM15 5h1v1h-1zM17 5h2v1h-2zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM8 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM22 6h2v1h-2zM26 6h1v1h-1zM11 7h1v1h-1zM13 7h2v1h-2zM17 7h1v1h-1zM19 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM12 8h2v1h-2zM20 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM20 9h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM18 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM0 11h1v1h-1zM20 11h1v1h-1zM0 12h1v1h-1zM6 12h1v1h-1zM11 12h1v1h-1zM20 12h1v1h-1zM25 12h1v1h-1zM28 12h1v1h-1zM1 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM16 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM1 14h2v1h-2zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM17 14h1v1h-1zM24 14h1v1h-1zM27 14h2v1h-2zM2 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM5 16h2v1h-2zM9 16h2v1h-2zM15 16h3v1h-3zM20 16h1v1h-1zM23 16h1v1h-1zM27 16h2v1h-2zM1 17h1v1h-1zM4 17h1v1h-1zM9 17h2v1h-2zM12 17h1v1h-1zM16 17h1v1h-1zM0 18h1v1h-1zM2 18h2v1h-2zM6 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM28 18h1v1h-1zM7 19h1v1h-1zM12 19h2v1h-2zM18 19h1v1h-1zM0 20h1v1h-1zM6 20h1v1h-1zM15 20h1v1h-1zM23 20h1v1h-1zM9 21h3v1h-3zM20 21h1v1h-1zM24 21h1v1h-1zM27 21h1v1h-1zM0 22h2v1h-2zM3 22h2v1h-2zM12 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM22 22h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM16 23h1v1h-1zM25 23h1v1h-1zM3 24h1v1h-1zM8 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1zM0 25h1v1h-1zM2 25h2v1h-2zM11 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM24 25h1v1h-1zM27 25h2v1h-2zM0 26h1v1h-1zM3 26h2v1h-2zM8 26h1v1h-1zM13 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM23 26h2v1h-2zM28 26h1v1h-1zM0 27h1v1h-1zM21 27h1v1h-1zM0 28h2v1h-2zM3 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM17 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM27 28h2v1h-2z"/><path fill="#384f2c" d="M1 0h1v1h-1zM4 0h2v1h-2zM9 0h3v1h-3zM18 0h1v1h-1zM24 0h2v1h-2zM28 0h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM28 1h1v1h-1zM9 2h1v1h-1zM22 2h1v1h-1zM14 3h2v1h-2zM22 3h1v1h-1zM0 4h1v1h-1zM3 4h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM14 5h1v1h-1zM19 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM10 6h1v1h-1zM24 6h1v1h-1zM9 7h1v1h-1zM18 7h1v1h-1zM2 8h1v1h-1zM11 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM17 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM16 10h1v1h-1zM22 10h1v1h-1zM26 10h1v1h-1zM9 11h2v1h-2zM12 11h2v1h-2zM16 11h1v1h-1zM23 11h1v1h-1zM1 12h1v1h-1zM4 12h2v1h-2zM8 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM18 12h1v1h-1zM21 12h2v1h-2zM0 13h1v1h-1zM3 13h1v1h-1zM9 13h1v1h-1zM20 13h1v1h-1zM0 14h1v1h-1zM7 14h1v1h-1zM12 14h1v1h-1zM25 14h1v1h-1zM16 15h1v1h-1zM7 16h1v1h-1zM21 16h2v1h-2zM25 16h1v1h-1zM13 17h1v1h-1zM21 17h2v1h-2zM28 17h1v1h-1zM11 18h1v1h-1zM21 18h1v1h-1zM23 18h2v1h-2zM27 18h1v1h-1zM1 19h1v1h-1zM10 19h1v1h-1zM16 19h1v1h-1zM21 19h1v1h-1zM25 19h1v1h-1zM4 20h1v1h-1zM7 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM21 20h2v1h-2zM16 21h1v1h-1zM19 21h1v1h-1zM28 21h1v1h-1zM2 22h1v1h-1zM5 22h2v1h-2zM10 22h1v1h-1zM20 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM6 24h1v1h-1zM11 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 25h1v1h-1zM26 25h1v1h-1zM2 26h1v1h-1zM6 26h1v1h-1zM10 26h1v1h-1zM16 26h1v1h-1zM20 26h1v1h-1zM25 26h1v1h-1zM6 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM18 27h1v1h-1zM23 27h1v1h-1zM10 28h1v1h-1zM20 28h1v1h-1zM25 28h1v1h-1z"/><path fill="#2e4423" d="M2 0h1v1h-1zM17 0h1v1h-1zM22 0h2v1h-2zM15 1h1v1h-1zM3 2h2v1h-2zM6 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM9 3h1v1h-1zM20 3h1v1h-1zM24 4h2v1h-2zM28 4h1v1h-1zM11 5h1v1h-1zM16 5h1v1h-1zM6 6h1v1h-1zM12 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM25 6h1v1h-1zM27 6h2v1h-2zM15 7h1v1h-1zM0 8h1v1h-1zM17 8h1v1h-1zM24 8h1v1h-1zM22 9h1v1h-1zM25 9h1v1h-1zM13 10h1v1h-1zM17 10h1v1h-1zM28 10h1v1h-1zM11 11h1v1h-1zM17 11h1v1h-1zM24 11h1v1h-1zM27 11h1v1h-1zM2 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM27 12h1v1h-1zM21 13h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM20 14h3v1h-3zM13 15h2v1h-2zM17 15h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM19 16h1v1h-1zM8 17h1v1h-1zM25 17h2v1h-2zM3 19h1v1h-1zM9 19h1v1h-1zM17 19h1v1h-1zM23 19h1v1h-1zM27 19h1v1h-1zM10 20h1v1h-1zM16 20h2v1h-2zM20 20h1v1h-1zM24 20h1v1h-1zM8 21h1v1h-1zM26 21h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM28 22h1v1h-1zM12 23h1v1h-1zM15 23h1v1h-1zM17 23h2v1h-2zM4 24h1v1h-1zM10 24h1v1h-1zM22 24h2v1h-2zM4 25h1v1h-1zM6 25h1v1h-1zM23 25h1v1h-1zM17 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM2 28h1v1h-1zM4 28h2v1h-2zM14 28h1v1h-1z"/><path fill="url(#jv)" d="M0 0h7v1h-7zM9 0h3v1h-3zM13 0h3v1h-3zM17 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h1v1h-1zM11 3h2v1h-2zM14 3h3v1h-3zM18 3h3v1h-3zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM13 4h3v1h-3zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM11 5h1v1h-1zM14 5h7v1h-7zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h3v1h-3zM17 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM11 8h3v1h-3zM16 8h2v1h-2zM19 8h2v1h-2zM24 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM11 9h2v1h-2zM16 9h2v1h-2zM20 9h3v1h-3zM25 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h2v1h-2zM16 10h3v1h-3zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h3v1h-3zM0 11h1v1h-1zM9 11h5v1h-5zM16 11h2v1h-2zM20 11h1v1h-1zM23 11h2v1h-2zM27 11h1v1h-1zM0 12h3v1h-3zM4 12h3v1h-3zM8 12h1v1h-1zM10 12h2v1h-2zM13 12h2v1h-2zM17 12h2v1h-2zM20 12h3v1h-3zM25 12h1v1h-1zM27 12h2v1h-2zM0 13h2v1h-2zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM16 13h1v1h-1zM20 13h3v1h-3zM25 13h1v1h-1zM28 13h1v1h-1zM0 14h3v1h-3zM6 14h2v1h-2zM9 14h5v1h-5zM17 14h1v1h-1zM20 14h3v1h-3zM24 14h2v1h-2zM27 14h2v1h-2zM2 15h1v1h-1zM13 15h2v1h-2zM16 15h2v1h-2zM20 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM5 16h3v1h-3zM9 16h2v1h-2zM12 16h1v1h-1zM14 16h4v1h-4zM19 16h5v1h-5zM25 16h1v1h-1zM27 16h2v1h-2zM1 17h1v1h-1zM4 17h1v1h-1zM8 17h3v1h-3zM12 17h2v1h-2zM16 17h1v1h-1zM21 17h2v1h-2zM25 17h2v1h-2zM28 17h1v1h-1zM0 18h1v1h-1zM2 18h2v1h-2zM6 18h1v1h-1zM10 18h2v1h-2zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM23 18h2v1h-2zM27 18h2v1h-2zM1 19h1v1h-1zM3 19h1v1h-1zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h2v1h-2zM16 19h3v1h-3zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM4 20h1v1h-1zM6 20h2v1h-2zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h4v1h-4zM20 20h5v1h-5zM8 21h4v1h-4zM16 21h1v1h-1zM19 21h2v1h-2zM24 21h1v1h-1zM26 21h3v1h-3zM0 22h7v1h-7zM9 22h5v1h-5zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM15 23h4v1h-4zM20 23h1v1h-1zM24 23h2v1h-2zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h2v1h-2zM16 24h3v1h-3zM20 24h5v1h-5zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM11 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h2v1h-2zM26 25h3v1h-3zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM16 26h2v1h-2zM19 26h3v1h-3zM23 26h3v1h-3zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM17 27h2v1h-2zM20 27h2v1h-2zM23 27h2v1h-2zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h1v1h-1zM10 28h2v1h-2zM13 28h2v1h-2zM17 28h1v1h-1zM20 28h1v1h-1zM22 28h1v1h-1zM24 28h2v1h-2zM27 28h2v1h-2z"/></svg></div>
 </section>
 
 </main>
 
 <footer class="pied">
-  <a class="marque" href="#accueil" translate="no"><span class="vide" data-e="nom">Nom de l’entreprise</span></a>
-  <a href="#realisations">Réalisations</a>
-  <a href="#devis">Demander un devis</a>
+  <a class="marque" href="#accueil" translate="no" data-e="nom">Rénovation à Paris</a>
+  <a href="#realisations">Ses chantiers</a>
+  <a href="#devis">Lui écrire</a>
   <a href="#passer">Faire passer l’adresse</a>
   <a href="#accueil" data-lien-insta target="_blank" rel="noopener" hidden>Instagram</a>
   <a href="#accueil" data-lien-fb target="_blank" rel="noopener" hidden>Facebook</a>
   <button class="lien" type="button" id="b-mentions">Mentions légales</button>
 </footer>
 </div>
+
+<nav class="pouce cache" aria-label="Raccourcis"><a class="bouton clair" href="#passer">Faire passer</a><a class="bouton" href="#devis">Lui écrire</a></nav>
 
 <dialog class="vue" id="vue" aria-label="Photos en grand">
   <div class="vue-haut"><p id="rang" aria-live="polite"></p>
@@ -539,7 +634,8 @@ void main(){
   </dl>
   <h3>Vos données</h3>
   <p>Le formulaire n’enregistre rien sur ce site&nbsp;: il prépare un message que vous envoyez vous-même, depuis WhatsApp ou votre messagerie. Aucun champ n’est obligatoire. La page n’utilise aucun outil de suivi. L’hébergeur, GitHub, enregistre l’adresse IP des visiteurs pour des raisons de sécurité.</p>
-  <p>Une fois le message envoyé, l’entreprise reçoit ce que vous y avez mis&nbsp;: nom, téléphone, lieu du chantier, description, photos et, si vous l’indiquez, le nom de la personne qui vous envoie. Elle s’en sert pour vous répondre et préparer le devis que vous demandez, et rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Elle garde ces informations trois ans au plus après votre dernier échange. Un message WhatsApp passe aussi par les services de Meta, selon ses propres règles.</p>
+  <p>Une fois le message envoyé, l’entreprise reçoit ce que vous y avez mis&nbsp;: prénom, lieu du chantier, description, photos et, si vous l’indiquez, le nom de la personne qui vous a donné l’adresse. Si vous passez par cette personne, elle lit aussi votre message. L’entreprise s’en sert pour vous répondre et préparer le devis que vous demandez, et rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Elle garde ces informations trois ans au plus après votre dernier échange. Un message WhatsApp passe aussi par les services de Meta, selon ses propres règles.</p>
+  <p>Le prénom ajouté pour faire passer l’adresse voyage dans le lien que vous envoyez, et nulle part ailleurs&nbsp;: les personnes qui ouvrent ce lien le lisent, le site ne le garde pas.</p>
   <p>Pour consulter, corriger ou faire effacer ces informations, écrivez à l’entreprise aux coordonnées ci-dessus. Si sa réponse ne vous convient pas, vous pouvez saisir la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.</p>
   <h3>Photos</h3>
   <p>Les photos montrent des chantiers de l’entreprise. Elles ne peuvent pas être réutilisées sans son accord.</p>
@@ -583,6 +679,7 @@ const ENTREPRISE = {
   if (E.email) branche("[data-lien-mail]", "mailto:" + E.email, E.email);
   if (E.instagram) branche("[data-lien-insta]", E.instagram);
   if (E.facebook) branche("[data-lien-fb]", E.facebook);
+  const numero = inter(E.whatsapp || E.telephone); $("#relais").hidden = !!(numero || E.email); $("#b-mail").hidden = !E.email;
   const gages = [E.devis, E.assurance && "Assurance décennale\u00a0: " + E.assurance].filter(Boolean);
   if (gages.length) { $("#gages").textContent = gages.join(". ") + "."; $("#gages").hidden = false; }
   if (E.nom) {   // fiche de l'entreprise, lue par les moteurs de recherche
@@ -594,8 +691,14 @@ const ENTREPRISE = {
     document.head.append(f);
   }
 
-  /* Les liens du menu s'arrêtent juste sous l'en-tête, quelle que soit sa hauteur */
-  new ResizeObserver(() => { document.documentElement.style.scrollPaddingTop = $(".haut").offsetHeight + "px"; }).observe($(".haut"));
+  /* Les liens du menu s'arrêtent juste sous l'en-tête, quand il reste collé en haut */
+  const haut = $(".haut");
+  new ResizeObserver(() => { document.documentElement.style.scrollPaddingTop = (getComputedStyle(haut).position === "sticky" ? haut.offsetHeight : 0) + "px"; }).observe(haut);
+  new ResizeObserver(ajusteTitre).observe($(".page")); document.fonts?.ready.then(ajusteTitre);
+
+  /* Sur téléphone, la barre du bas laisse d'abord voir la photo, puis s'efface quand le formulaire arrive */
+  const pouce = $(".pouce"), devis = $("#devis"), barre = () => pouce.classList.toggle("cache", scrollY < 90 || devis.getBoundingClientRect().top < innerHeight * .65);
+  addEventListener("scroll", barre, {passive: true}); addEventListener("resize", barre); barre();
 
   /* Pendant / après : on glisse n'importe où sur l'image, ou on utilise les flèches du clavier */
   const avap = $("#avap"), curseur = $("#curseur"), etiqG = avap.querySelector(".etiq.g"), etiqD = avap.querySelector(".etiq.d");
@@ -611,19 +714,23 @@ const ENTREPRISE = {
   curseur.addEventListener("input", () => place(+curseur.value));
   place(56);
 
-  /* Loupe de l'accueil : à la souris, la photo se regarde de près */
-  const cadre = $(".accueil-photo"), loupe = $(".loupe"), ph = cadre.querySelector("img");
+  /* Loupe : à la souris, chaque photo de chantier se regarde de près */
   if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
-    const zoom = 2.1;
-    cadre.addEventListener("pointermove", e => {
-      const r = cadre.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, c = loupe.offsetWidth, b = c - 8;
-      const k = Math.max(r.width / ph.naturalWidth, r.height / ph.naturalHeight), w = ph.naturalWidth * k, h = ph.naturalHeight * k;
-      if (!loupe.style.backgroundImage) loupe.style.backgroundImage = `url("${grande(ph)}")`;
-      loupe.style.backgroundSize = `${w * zoom}px ${h * zoom}px`;
-      loupe.style.backgroundPosition = `${b / 2 - (x + (w - r.width) / 2) * zoom}px ${b / 2 - (y + (h - r.height) / 2) * zoom}px`;
-      loupe.style.transform = `translate(${x - c / 2}px,${y - c / 2}px)`; loupe.classList.add("on");
-    });
-    cadre.addEventListener("pointerleave", () => loupe.classList.remove("on"));
+    const loupe = document.createElement("span"); loupe.className = "loupe"; loupe.setAttribute("aria-hidden", "true");
+    for (const b of $$("#realisations .photo")) {
+      const ph = b.querySelector("img");
+      b.addEventListener("pointermove", e => {
+        if (e.pointerType !== "mouse" || !(e.movementX || e.movementY)) return;
+        const r = b.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, c = Math.round(Math.min(200, r.width * .5)), i = c - 8;
+        const [px, py] = getComputedStyle(ph).objectPosition.split(" ").map(v => parseFloat(v) / 100), W = +ph.getAttribute("width"), H = +ph.getAttribute("height");
+        const k = Math.max(r.width / W, r.height / H), zoom = Math.max(1.6, Math.min(2.4, 1 / k)), w = W * k, h = H * k;
+        if (loupe.parentNode !== b) { b.append(loupe); loupe.style.backgroundImage = `url("${grande(ph)}")`; }
+        loupe.style.width = loupe.style.height = c + "px"; loupe.style.backgroundSize = `${w * zoom}px ${h * zoom}px`;
+        loupe.style.backgroundPosition = `${i / 2 - (x + (w - r.width) * px) * zoom}px ${i / 2 - (y + (h - r.height) * py) * zoom}px`;
+        loupe.style.transform = `translate(${x - c / 2}px,${y - c / 2}px)`;
+      });
+      b.addEventListener("pointerleave", () => loupe.remove());
+    }
   }
 
   /* Photos en grand */
@@ -650,29 +757,39 @@ const ENTREPRISE = {
     const r = e.target.getBoundingClientRect(), k = Math.min(r.width / e.target.naturalWidth, r.height / e.target.naturalHeight), l = e.target.naturalWidth * k / 2, h = e.target.naturalHeight * k / 2;
     if (Math.abs(e.clientX - r.left - r.width / 2) > l || Math.abs(e.clientY - r.top - r.height / 2) > h) vue.close(); });
   vue.addEventListener("keydown", e => { const d = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (d) { e.preventDefault(); va(ici + d, true); } });
-  vue.addEventListener("close", () => { if (location.hash.startsWith("#photo-")) history.replaceState(null, "", location.pathname + location.search); retour?.focus({preventScroll: true}); });
-  // un lien vers une photo l'ouvre directement
-  const depuisAdresse = () => {
-    const nom = /^#photo-(.+)$/.exec(location.hash)?.[1], k = nom ? photos.findIndex(p => p.dataset.nom === nom) : -1;
+  vue.addEventListener("close", () => {
+    const a = lireAdresse(); if (a.has("photo")) { const de = propre(a.get("de")); history.replaceState(null, "", location.pathname + location.search + (de ? "#de=" + encodeURIComponent(de) : "")); }
+    retour?.focus({preventScroll: true});
+  });
+
+  /* Un lien peut ouvrir une photo précise (#photo-…) et porter le prénom de la personne qui l'envoie (#de=…) */
+  const form = $("#formulaire"), depuisAdresse = () => {
+    const nom = lireAdresse().get("photo"), k = nom ? photos.findIndex(p => p.dataset.nom === nom) : -1, de = accueille();
+    if (de && !form.elements.part.value) { form.elements.part.value = de; ecrit(); }
     if (k >= 0) { retour = photos[k].closest(".photo"); if (!vue.open) vue.showModal(); va(k); $("#v-ferme").focus(); }
   };
-  addEventListener("hashchange", depuisAdresse); depuisAdresse();
 
-  /* Bouche à oreille : envoyer le site, ou une photo précise */
-  const ADRESSE = "https://raphael04c.github.io/renovation/", mot = `Une adresse pour refaire une salle de bains${E.nom ? `\u00a0: ${[E.nom, E.telephone].filter(Boolean).join(", ")}` : ""}. Ses chantiers en photos\u00a0:`;
+  /* Bouche à oreille : envoyer le site, ou une photo, avec son prénom si on veut */
+  const ADRESSE = "https://raphael04c.github.io/renovation/", mot = `Une adresse pour refaire une salle de bains, une cuisine ou un appartement à Paris${E.nom ? `\u00a0: ${[E.nom, E.telephone].filter(Boolean).join(", ")}` : ""}. Ses chantiers en photos\u00a0:`;
+  const passeur = $("#passeur"), signe = () => { const n = majuscule(propre(passeur.value)); return n ? "#de=" + encodeURIComponent(n) : ""; };
   const copie = async t => { try { await navigator.clipboard.writeText(t); return true; } catch { return false; } };
   const partage = async (url, texte) => {   // vrai : envoyé ou annulé ; faux : l'appareil ne sait pas partager
     if (!navigator.share) return false;
     try { await navigator.share({text: texte, url}); return true; } catch (e) { return e.name === "AbortError"; }
   };
-  const passe = $("#b-passe"), etatPasse = $("#etat-passe"); passe.href = "https://wa.me/?text=" + encodeURIComponent(`${mot} ${ADRESSE}`);
+  const passe = $("#b-passe"), etatPasse = $("#etat-passe"), copieAdresse = async () => { const u = ADRESSE + signe(); etatPasse.textContent = await copie(u) ? "Adresse copiée. Collez-la dans un message." : u; };
+  const relit = () => {
+    $("#lira").textContent = phrase(majuscule(propre(passeur.value))); etatPasse.textContent = "";
+    passe.href = "https://wa.me/?text=" + encodeURIComponent(`${mot} ${ADRESSE}${signe()}`);
+  };
+  passeur.addEventListener("input", relit); relit();
   if (navigator.share) {
     passe.textContent = "Envoyer à quelqu’un"; passe.removeAttribute("target");
-    passe.addEventListener("click", async e => { e.preventDefault(); if (!await partage(ADRESSE, mot)) etatPasse.textContent = await copie(ADRESSE) ? "Adresse copiée. Collez-la dans un message." : ADRESSE; });
+    passe.addEventListener("click", async e => { e.preventDefault(); if (!await partage(ADRESSE + signe(), mot)) copieAdresse(); });
   }
-  $("#b-adresse").addEventListener("click", async () => { etatPasse.textContent = await copie(ADRESSE) ? "Adresse copiée. Collez-la dans un message." : ADRESSE; });
+  $("#b-adresse").addEventListener("click", copieAdresse);
   let mention; $("#v-envoi").addEventListener("click", async () => {
-    const p = photos[ici], url = `${ADRESSE}photo/${p.dataset.nom}.html`;
+    const p = photos[ici], url = `${ADRESSE}photo/${p.dataset.nom}.html${signe()}`;
     if (await partage(url, p.alt)) return;
     rang.textContent = await copie(url) ? "Adresse copiée" : url; clearTimeout(mention); mention = setTimeout(() => montre(ici), 3200);
   });
@@ -683,36 +800,36 @@ const ENTREPRISE = {
   $("#m-ferme").addEventListener("click", () => mentions.close());
   mentions.addEventListener("click", e => { if (e.target === mentions) mentions.close(); });
 
-  /* Le panneau de devis grandit rang par rang, pour que son bord tombe toujours sur un joint */
-  const panneau = $(".panneau"), ajuste = () => {
-    const n = +getComputedStyle(panneau).getPropertyValue("--n") || 36, rang3 = 3 * $(".page").clientWidth / n;
-    panneau.style.minHeight = ""; panneau.style.minHeight = Math.ceil((panneau.offsetHeight - 1) / rang3) * rang3 + "px";
+  /* Le panneau grandit rang par rang, pour que son bord tombe toujours sur un joint */
+  const ajuste = () => {
+    const n = +getComputedStyle(form).getPropertyValue("--n") || 36, rang3 = 3 * $(".page").clientWidth / n;
+    form.style.minHeight = ""; form.style.minHeight = Math.ceil((form.offsetHeight - 1) / rang3) * rang3 + "px";
   };
-  new ResizeObserver(ajuste).observe($("#formulaire")); addEventListener("resize", ajuste); document.fonts?.ready.then(ajuste);
+  new ResizeObserver(ajuste).observe($(".champs")); addEventListener("resize", ajuste); document.fonts?.ready.then(ajuste);
 
-  /* Demande de devis : le message s'écrit pendant qu'on remplit, rien n'est envoyé ni gardé par la page */
-  const form = $("#formulaire"), apercu = $("#apercu"), etat = $("#etat"), wa = $("#b-wa"), mail = $("#b-mail");
+  /* Lui écrire : le message s'écrit pendant qu'on remplit, rien n'est envoyé ni gardé par la page */
+  const apercu = $("#apercu"), etat = $("#etat"), wa = $("#b-wa"), mail = $("#b-mail");
   const de = q => {   // « de la part de Camille », « d'un voisin », « du voisin »
     q = q.replace(/[.,;\s]+$/, "").replace(/^(une?|le|la|les|mon|ma|mes|notre|nos|votre)\s/i, m => m.toLowerCase());
     return /^le\s/.test(q) ? "du " + q.slice(3) : /^les\s/.test(q) ? "des " + q.slice(4) : (/^([aeiouàâäéèêëîïôöûü]|y[^aeiou])/i.test(q) ? "d’" : "de ") + q;
   };
   const message = () => {
-    const v = n => (form.elements[n].value || "").trim(), lieu = v("lieu"), projet = v("projet"), qui = [v("nom"), v("tel")].filter(Boolean).join(", ");
+    const v = n => (form.elements[n].value || "").trim(), lieu = v("lieu"), projet = v("projet"), qui = v("prenom");
     return `Bonjour, ${v("part") ? `je viens de la part ${de(v("part"))}. Je` : "je"} voudrais refaire ${v("piece")}${lieu ? ` (${lieu})` : ""}.` + (projet ? `\n${projet}` : "") + (qui ? `\n${qui}` : "");
   };
-  const ecrit = () => {
-    const m = message(), num = inter(E.whatsapp || E.telephone); apercu.textContent = m; ajuste();
-    wa.href = `https://wa.me/${num}?text=${encodeURIComponent(m)}`;
+  function ecrit() {
+    const m = message(); apercu.textContent = m; etat.textContent = ""; ajuste();
+    wa.href = `https://wa.me/${numero}?text=${encodeURIComponent(m)}`;
     mail.href = `mailto:${E.email}?subject=${encodeURIComponent("Demande de devis")}&body=${encodeURIComponent(m)}`;
-  };
-  form.addEventListener("input", () => { ecrit(); if (E.telephone || E.whatsapp || E.email) etat.textContent = ""; });
+  }
+  form.addEventListener("input", ecrit);
   form.addEventListener("submit", e => { e.preventDefault(); wa.focus(); });
   $("#b-copie").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(message()); etat.textContent = "Message copié. Collez-le où vous voulez."; }
-    catch { getSelection().selectAllChildren(apercu); etat.textContent = "Le message est sélectionné\u00a0: copiez-le avec votre clavier ou un appui long."; }
+    if (await copie(message())) etat.textContent = "Message copié. Collez-le où vous voulez.";
+    else { getSelection().selectAllChildren(apercu); etat.textContent = "Le message est sélectionné\u00a0: copiez-le avec votre clavier ou un appui long."; }
   });
-  if (!E.telephone && !E.whatsapp && !E.email) etat.textContent = "Site en préparation\u00a0: sans numéro enregistré, WhatsApp vous laisse choisir le contact.";
-  ecrit(); addEventListener("pageshow", ecrit);
+  ecrit(); addEventListener("pageshow", () => { ecrit(); relit(); });
+  addEventListener("hashchange", depuisAdresse); depuisAdresse();
 }
 </script>
 </body>
