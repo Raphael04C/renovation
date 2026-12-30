@@ -1,4 +1,4 @@
-# Site vitrine, rénovation à Paris
+# Site vitrine, rénovation sur mesure
 
 Une seule page : `index.html`, avec ses photos dans `photos/` et sa police dans `polices/`. Les pages du dossier `photo/` donnent un aperçu quand on envoie une photo précise dans un message.
 

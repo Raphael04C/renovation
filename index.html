@@ -2,16 +2,16 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Rénovation à Paris : salles de bains, cuisines, appartements</title>
+<title>Rénovation sur mesure : salles de bains, cuisines, appartements</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Rénovation de salles de bains, de cuisines et d’appartements à Paris et en Île-de-France : marbre, carrelage, douches, meubles et lumière. Huit réalisations en photos.">
 <link rel="canonical" href="https://raphael04c.github.io/renovation/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://raphael04c.github.io/renovation/">
-<meta property="og:title" content="Rénovation à Paris : salles de bains, cuisines, appartements">
-<meta property="og:description" content="Marbre, carrelage, meubles, lumière. Huit réalisations en photos, et de quoi lui écrire.">
-<meta property="og:image" content="https://raphael04c.github.io/renovation/partage.jpg?v=3">
+<meta property="og:title" content="Rénovation sur mesure : salles de bains, cuisines, appartements">
+<meta property="og:description" content="À Paris et en Île-de-France. Huit réalisations en photos, et de quoi lui écrire.">
+<meta property="og:image" content="https://raphael04c.github.io/renovation/partage.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -230,21 +230,20 @@ h1.nomme{font-size:calc(clamp(40px,6.8cqw,146px)*var(--k,1));line-height:.98}
 /* ── Lui écrire ── */
 .devis{position:relative;padding:calc(var(--t)*4) var(--g) calc(var(--t)*3);overflow:hidden}
 .devis>.faience{inset:0;background-repeat:repeat}
-.panneau{position:relative;display:grid;grid-template:"t f" auto "b f" 1fr "b e" auto/minmax(0,1fr) minmax(0,1.08fr);gap:32px calc(var(--t)*2);padding:clamp(28px,4cqw,72px);background:var(--blanc);box-shadow:0 0 0 3px #d5dac5}
-.p-texte{grid-area:t}
-.p-texte>p{max-width:28em;margin-top:18px;font-size:18px;color:var(--gris)}
-.direct{display:grid;gap:4px;margin-top:22px;font-size:18px}
+.panneau{position:relative;display:grid;grid-template:"t i" auto "g d" 1fr/minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,2.7cqw,44px) calc(var(--t)*2);padding:clamp(28px,4cqw,72px);background:var(--blanc);box-shadow:0 0 0 3px #d5dac5}
+.panneau>h2{grid-area:t}
+.p-texte{grid-area:i;align-self:end}
+.p-texte>p{max-width:30em;font-size:18px;color:var(--gris)}
+.direct{display:grid;gap:4px;margin-top:14px;font-size:18px}
 .p-texte>.gages{margin-top:14px;font-size:16px;color:var(--encre)}
 .direct:not(:has(a:not([hidden]))){display:none}
 .direct a{justify-self:start;padding:8px 0;font-weight:500;text-underline-offset:.3em;text-decoration-color:var(--trait)}
-.bulle{grid-area:b;align-self:start;position:relative;padding-bottom:12px}
-.bulle b,.t,legend{display:block;margin-bottom:8px;padding:0;font-weight:500}
-.bulle p{padding:18px 22px;font-size:19px;line-height:1.5;border-radius:2px;background:var(--anis);white-space:pre-line;overflow-wrap:anywhere}
-.bulle p::after{content:"";position:absolute;left:22px;bottom:1px;border:6px solid transparent;border-top-color:var(--anis);border-left-color:var(--anis)}
-.champs{grid-area:f;display:grid;grid-template:auto auto 1fr/1fr 1fr;gap:20px 18px}
-.champs>*{grid-column:1/-1}
-.champs>.demi{grid-column:auto;display:flex;flex-direction:column;justify-content:flex-end}
-.champs>.large{display:flex;flex-direction:column}.large textarea{flex:1}
+.t,legend{display:block;margin-bottom:8px;padding:0;font-weight:500}
+.t span{font-weight:360;color:var(--gris)}
+.champs{display:grid;gap:20px;align-content:start}
+.gauche{grid-area:g;grid-template-rows:auto auto 1fr;align-content:stretch}
+.droite{grid-area:d}
+.large{display:flex;flex-direction:column}.large textarea{flex:1}
 fieldset{margin:0;padding:0;border:0}
 .choix{display:flex;flex-wrap:wrap;gap:8px}
 .choix label{position:relative;display:inline-flex;align-items:center;min-height:46px;padding:8px 16px;border-radius:2px;background:var(--pale);cursor:pointer;touch-action:manipulation;transition:background-color .15s}
@@ -252,29 +251,27 @@ fieldset{margin:0;padding:0;border:0}
 .choix input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 .choix label:has(:checked){background:var(--email);color:#fff}
 .choix label:has(:focus-visible){outline:3px solid var(--foyer);outline-offset:3px}
-input[type=text],textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #8b957b;border-radius:2px;background:#fff}
+input:is([type=text],[type=tel]),textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #8b957b;border-radius:2px;background:#fff}
 textarea{min-height:92px;resize:vertical}
-input[type=text]:hover,textarea:hover{border-color:var(--email)}
+input:is([type=text],[type=tel]):hover,textarea:hover{border-color:var(--email)}
 ::placeholder{color:#6d775f;opacity:1}
 [aria-invalid=true]{border-color:#9a2b17!important}
-.champs>.erreur{margin-top:-10px;font-size:16px;font-weight:500;color:#9a2b17}
+.erreur{margin-top:6px;font-size:16px;font-weight:500;color:#9a2b17}
 .piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.panneau[data-mode=feuille] .part{grid-column:1/-1}
-.envoi-bloc{grid-area:e;align-self:end}
+.depart{margin-top:6px}
 .envoi{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
-.relais{max-width:34em;margin-bottom:16px;padding-left:14px;border-left:3px solid var(--anis)}
-.petit{max-width:34em;margin-top:6px;font-size:15px;line-height:1.55;color:var(--gris)}
+.petit{max-width:34em;margin-top:4px;font-size:15px;line-height:1.55;color:var(--gris)}
 .petit .lien{padding:4px 0;font-size:15px}
 .bouton:disabled{opacity:.65;cursor:default}
 .fini{grid-area:s;display:none;flex-wrap:wrap;align-items:center;gap:12px 22px}
-.panneau[data-etat=envoye]{grid-template:"t b" auto "t s" 1fr/minmax(0,1fr) minmax(0,1.08fr)}
-.panneau[data-etat=envoye]>:is(.champs,.envoi-bloc),.panneau[data-etat=envoye] :is(.direct,.gages){display:none}
+.panneau[data-etat=envoye]{grid-template:"t i" auto "t s" 1fr/minmax(0,1fr) minmax(0,1fr)}
+.panneau[data-etat=envoye]>.champs,.panneau[data-etat=envoye] :is(.direct,.gages){display:none}
 .panneau[data-etat=envoye]>.fini{display:flex;align-self:start}
 #t-devis:focus,#t-donnees:focus{outline:none}
 .etat{min-height:1.5em;margin-top:10px;font-size:16px;color:var(--gris);overflow-wrap:anywhere}
 #etat:empty{min-height:0;margin-top:8px}
-@container page (max-width:1080px){.panneau{grid-template:"t" auto "f" 1fr "b" auto "e" auto/minmax(0,1fr);gap:26px}.panneau[data-etat=envoye]{grid-template:"t" auto "b" auto "s" 1fr/minmax(0,1fr)}}
-@container page (max-width:680px){.devis{padding:calc(var(--t)*4) var(--t) calc(var(--t)*3)}.panneau{gap:24px;padding:28px 20px 24px}.champs{gap:18px}.champs>.demi{grid-column:1/-1}.envoi .bouton{flex:1 1 100%}}
+@container page (max-width:820px){.panneau{grid-template:"t" auto "i" auto "g" 1fr "d" auto/minmax(0,1fr);gap:20px}.p-texte{margin:-6px 0 6px}.panneau[data-etat=envoye]{grid-template:"t" auto "i" auto "s" 1fr/minmax(0,1fr)}}
+@container page (max-width:680px){.devis{padding:calc(var(--t)*4) var(--t) calc(var(--t)*3)}.panneau{padding:28px 20px 24px}.depart .bouton{width:100%}.t span{display:block}}
 
 /* ── Faire passer l'adresse ── */
 .passe{display:grid;grid-template-columns:calc(var(--t)*17) minmax(0,1fr);background:var(--anis)}
@@ -340,7 +337,7 @@ html:has(.vue[open]){overflow:hidden}
 <div class="page">
 
 <header class="haut">
-  <a class="marque" href="#accueil" translate="no" data-e="nom">Rénovation à Paris</a>
+  <a class="marque" href="#accueil" translate="no" data-e="nom">Rénovation sur mesure</a>
   <nav aria-label="Sections de la page">
     <a href="#realisations">Ses chantiers</a>
     <a href="#finitions">Les finitions</a>
@@ -548,7 +545,7 @@ void main(){
 <section class="etapes" id="deroule" aria-labelledby="t-der">
   <h2 id="t-der">Comment ça se passe</h2>
   <ol>
-    <li><strong>Vous lui écrivez</strong><span>La pièce, la ville, ce que vous aimeriez changer, et quelques photos.</span></li>
+    <li><strong>Vous lui écrivez</strong><span>La pièce, la ville, ce que vous avez en tête, et votre numéro.</span></li>
     <li><strong>Visite et mesures</strong><span>Vous regardez la pièce ensemble&nbsp;: les murs, les arrivées d’eau, l’accès à l’immeuble.</span></li>
     <li><strong>Devis écrit</strong><span>Poste par poste, matériaux compris. Vous ajustez avant de signer.</span></li>
     <li><strong>Travaux</strong><span>Sols couverts et arêtes sous carton, comme sur les photos prises en cours de route.</span></li>
@@ -559,42 +556,36 @@ void main(){
 <section class="devis" id="devis" aria-labelledby="t-devis">
   <div class="faience fixe" aria-hidden="true"><canvas></canvas></div>
   <form class="panneau" id="formulaire" autocomplete="on" novalidate>
+    <h2 id="t-devis" tabindex="-1">Écrivez-moi.</h2>
     <div class="p-texte">
-      <h2 id="t-devis" tabindex="-1">Écrivez-lui.</h2>
-      <p id="intro">Quelques lignes suffisent. <span data-sans-feuille>Ajoutez des photos de la pièce dans la conversation&nbsp;: c’est ce qui aide le plus.</span><span data-feuille hidden>Gardez des photos de la pièce sous la main&nbsp;: c’est ce qui aide le plus ensuite.</span></p>
+      <p id="intro">Quelques lignes suffisent. Gardez des photos de la pièce sous la main&nbsp;: c’est ce qui aide le plus ensuite.</p>
       <div class="direct"><a href="#devis" data-lien-tel hidden></a><a href="#devis" data-lien-mail hidden></a></div>
       <p class="gages" id="gages" hidden></p>
     </div>
-    <div class="champs">
+    <div class="champs gauche">
       <fieldset><legend>Vous voudriez refaire</legend><div class="choix">
-        <label><input type="radio" id="p1" name="piece" value="une salle de bains" checked>Salle de bains</label>
-        <label><input type="radio" id="p2" name="piece" value="une douche">Douche</label>
-        <label><input type="radio" id="p3" name="piece" value="une cuisine">Cuisine</label>
-        <label><input type="radio" id="p4" name="piece" value="une chambre">Chambre</label>
-        <label><input type="radio" id="p5" name="piece" value="un appartement entier">Appartement</label>
-        <label><input type="radio" id="p6" name="piece" value="une autre pièce">Autre pièce</label>
+        <label><input type="radio" id="p1" name="piece" value="Salle de bains" checked>Salle de bains</label>
+        <label><input type="radio" id="p2" name="piece" value="Douche">Douche</label>
+        <label><input type="radio" id="p3" name="piece" value="Cuisine">Cuisine</label>
+        <label><input type="radio" id="p4" name="piece" value="Chambre">Chambre</label>
+        <label><input type="radio" id="p5" name="piece" value="Appartement">Appartement</label>
+        <label><input type="radio" id="p6" name="piece" value="Autre pièce">Autre pièce</label>
       </div></fieldset>
-      <div><label class="t" for="lieu">Où se trouve le chantier&nbsp;?</label><input type="text" id="lieu" name="lieu" autocomplete="address-level2" placeholder="Paris 11e, Montreuil…"></div>
+      <div><label class="t" for="ville">Où se trouve le chantier&nbsp;? <span>Juste la ville, ça suffit.</span></label><input type="text" id="ville" name="ville" autocomplete="address-level2"></div>
       <div class="large"><label class="t" for="projet">Ce que vous avez en tête</label><textarea id="projet" name="projet" placeholder="Remplacer la baignoire par une douche, refaire le carrelage…"></textarea></div>
-      <div class="demi part"><label class="t" for="part">Qui vous a parlé de lui&nbsp;?</label><input type="text" id="part" name="part" autocomplete="off" placeholder="Un voisin…"></div>
-      <div class="demi"><label class="t" for="prenom">Votre prénom</label><input type="text" id="prenom" name="prenom" autocomplete="given-name"></div>
-      <div class="demi" data-feuille hidden><label class="t" for="contact">Votre téléphone ou e-mail</label><input type="text" id="contact" name="contact" autocomplete="tel" aria-describedby="err-contact"></div>
-      <p class="erreur" id="err-contact" hidden>Il faut un téléphone ou un e-mail pour vous répondre.</p>
+    </div>
+    <div class="champs droite">
+      <div><label class="t" for="part">Quelqu’un vous a parlé de moi&nbsp;?</label><input type="text" id="part" name="part" autocomplete="off" placeholder="Un voisin…"></div>
+      <div><label class="t" for="prenom">Votre prénom</label><input type="text" id="prenom" name="prenom" autocomplete="given-name"></div>
+      <div><label class="t" for="numero">Votre numéro <span>pour vous recontacter</span></label><input type="tel" id="numero" name="numero" autocomplete="tel" inputmode="tel" aria-describedby="err-numero"><p class="erreur" id="err-numero" hidden>Il faut un numéro pour vous recontacter.</p></div>
       <div class="piege" aria-hidden="true"><label for="site">Ne pas remplir</label><input type="text" id="site" name="site" tabindex="-1" autocomplete="off"></div>
-    </div>
-    <div class="bulle"><b>Votre message</b><p id="apercu">Bonjour, je voudrais refaire une salle de bains.</p></div>
-    <div class="envoi-bloc">
-      <p class="relais" id="relais">Son numéro n’est pas encore sur le site. Envoyez ce message à la personne qui vous a parlé de lui&nbsp;: elle le lui fera suivre.</p>
-      <div class="envoi">
-        <button class="bouton" type="submit" id="b-envoi" data-feuille hidden>Envoyer ma demande</button>
-        <a class="bouton" id="b-wa" href="https://wa.me/" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
-        <a class="bouton clair" id="b-mail" href="mailto:" hidden>Envoyer par e-mail</a>
-        <button class="lien" type="button" id="b-copie">Copier le message</button>
+      <div class="depart">
+        <button class="bouton" type="submit" id="b-envoi">Envoyez votre demande</button>
+        <p class="etat" id="etat" role="status"></p>
+        <p class="petit">Votre demande est enregistrée pour vous répondre, et pour rien d’autre. <button type="button" class="lien" id="b-donnees">Vos données</button></p>
       </div>
-      <p class="etat" id="etat" role="status"></p>
-      <p class="petit" data-feuille hidden>Votre demande est enregistrée pour vous répondre, et pour rien d’autre. <button type="button" class="lien" id="b-donnees">Vos données</button></p>
     </div>
-    <div class="fini"><a class="bouton" href="#passer">Faire passer l’adresse</a><button class="lien" type="button" id="b-autre">Écrire une autre demande</button></div>
+    <div class="fini"><a class="bouton" href="#passer">Faire passer l’adresse</a><button class="lien" type="button" id="b-autre">Envoyer une autre demande</button></div>
   </form>
 </section>
 
@@ -616,7 +607,7 @@ void main(){
 </main>
 
 <footer class="pied">
-  <a class="marque" href="#accueil" translate="no" data-e="nom">Rénovation à Paris</a>
+  <a class="marque" href="#accueil" translate="no" data-e="nom">Rénovation sur mesure</a>
   <a href="#realisations">Ses chantiers</a>
   <a href="#devis">Lui écrire</a>
   <a href="#passer">Faire passer l’adresse</a>
@@ -653,12 +644,10 @@ void main(){
     <dt>Hébergeur du site</dt><dd data-e="hebergeur" class="vide">À compléter</dd>
   </dl>
   <h3 id="t-donnees" tabindex="-1">Vos données</h3>
-  <p data-feuille hidden>Quand vous appuyez sur «&nbsp;Envoyer ma demande&nbsp;», ce que vous avez écrit est enregistré dans une feuille Google Sheets&nbsp;: prénom, téléphone ou e-mail, lieu, description du chantier et, si vous l’indiquez, la personne qui vous a parlé de lui. Avant cela, rien n’est enregistré. Seul un moyen de vous joindre est obligatoire.</p>
-  <p data-feuille hidden>L’entreprise et la personne qui l’aide à tenir ce site lisent cette feuille, pour vous répondre et préparer le devis que vous demandez, et pour rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Votre demande y reste trois ans au plus après votre dernier échange. Google héberge la feuille et peut la traiter hors d’Europe, selon ses propres règles.</p>
-  <p data-sans-feuille>Le formulaire n’enregistre rien sur ce site&nbsp;: il prépare un message que vous envoyez vous-même, depuis WhatsApp ou votre messagerie. Aucun champ n’est obligatoire.</p>
-  <p data-sans-feuille>Une fois le message envoyé, l’entreprise reçoit ce que vous y avez mis&nbsp;: prénom, lieu du chantier, description, photos et, si vous l’indiquez, le nom de la personne qui vous a parlé de lui. Si vous passez par cette personne, elle lit aussi votre message. L’entreprise s’en sert pour vous répondre et préparer le devis que vous demandez, et rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Elle garde ces informations trois ans au plus après votre dernier échange. Un message WhatsApp passe aussi par les services de Meta, selon ses propres règles.</p>
+  <p>Quand vous appuyez sur «&nbsp;Envoyez votre demande&nbsp;», ce que vous avez écrit est enregistré dans une feuille Google Sheets&nbsp;: la pièce, la ville, votre projet, votre prénom, votre numéro et, si vous l’indiquez, la personne qui vous a parlé de l’entreprise. Avant cela, rien n’est enregistré. Seul votre numéro est obligatoire.</p>
+  <p>L’entreprise et la personne qui l’aide à tenir ce site lisent cette feuille, pour vous répondre et préparer le devis que vous demandez, et pour rien d’autre&nbsp;; la base légale est la préparation d’un contrat à votre demande. Votre demande y reste trois ans au plus après votre dernier échange. Google héberge la feuille et peut la traiter hors d’Europe, selon ses propres règles.</p>
   <p>La page n’utilise aucun outil de suivi. L’hébergeur, GitHub, enregistre l’adresse IP des visiteurs pour des raisons de sécurité.</p>
-  <p>Le prénom ajouté pour faire passer l’adresse voyage dans le lien que vous envoyez, et nulle part ailleurs&nbsp;: les personnes qui ouvrent ce lien le lisent, le site ne le garde pas.</p>
+  <p>Le prénom ajouté pour faire passer l’adresse voyage dans le lien que vous envoyez. Les personnes qui ouvrent ce lien le lisent, et il se place dans leur formulaire, où elles peuvent l’effacer.</p>
   <p>Pour consulter, corriger ou faire effacer ces informations, écrivez à l’entreprise aux coordonnées ci-dessus. Si sa réponse ne vous convient pas, vous pouvez saisir la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.</p>
   <h3>Photos</h3>
   <p>Les photos montrent des chantiers de l’entreprise. Elles ne peuvent pas être réutilisées sans son accord.</p>
@@ -676,8 +665,7 @@ const ENTREPRISE = {
   prenom: "",         // prénom de l'artisan
   zone: "",           // ex. "Paris et en petite couronne"
   telephone: "",      // ex. "06 12 34 56 78"
-  whatsapp: "",       // numéro WhatsApp s'il est différent du téléphone
-  demandes: "",       // lien du script de la feuille Google qui reçoit les demandes (finit par /exec)
+  demandes: "https://script.google.com/macros/s/AKfycbwDX3VuGS5J1vUPGlwEQL28gE6_Sj_u94MT6YlRJwYasQgSzo792WrOluc3-rW2HQhR/exec",       // lien du script qui range les demandes dans la feuille Google (finit par /exec)
   email: "",
   instagram: "",      // adresse complète du compte
   facebook: "",
@@ -703,10 +691,6 @@ const ENTREPRISE = {
   if (E.email) branche("[data-lien-mail]", "mailto:" + E.email, E.email);
   if (E.instagram) branche("[data-lien-insta]", E.instagram);
   if (E.facebook) branche("[data-lien-fb]", E.facebook);
-  const numero = inter(E.whatsapp || E.telephone); $("#b-mail").hidden = !E.email;
-  /* Avec la feuille Google, la demande part d'ici ; sans elle, on prépare un message à envoyer soi-même */
-  const feuille = E.demandes; for (const el of $$("[data-feuille]")) el.hidden = !feuille; for (const el of $$("[data-sans-feuille]")) el.hidden = !!feuille;
-  $("#formulaire").dataset.mode = feuille ? "feuille" : "message"; $("#relais").hidden = !!(numero || E.email || feuille); $("#b-copie").hidden = !!feuille; $("#b-wa").hidden = !!feuille && !numero; $("#b-wa").classList.toggle("clair", !!feuille);
   const gages = [E.devis, E.assurance && "Assurance décennale\u00a0: " + E.assurance].filter(Boolean);
   if (gages.length) { $("#gages").textContent = gages.join(". ") + "."; $("#gages").hidden = false; }
   if (E.nom) {   // fiche de l'entreprise, lue par les moteurs de recherche
@@ -792,7 +776,7 @@ const ENTREPRISE = {
   /* Un lien peut ouvrir une photo précise (#photo-…) et porter le prénom de la personne qui l'envoie (#de=…) */
   const form = $("#formulaire"), depuisAdresse = () => {
     const nom = lireAdresse().get("photo"), k = nom ? photos.findIndex(p => p.dataset.nom === nom) : -1, de = accueille();
-    if (de && !form.elements.part.value) { form.elements.part.value = de; ecrit(); }
+    if (de && !form.elements.part.value) form.elements.part.value = de;
     if (k >= 0) { retour = photos[k].closest(".photo"); if (!vue.open) vue.showModal(); va(k); $("#v-ferme").focus(); }
   };
 
@@ -833,48 +817,28 @@ const ENTREPRISE = {
     const n = +getComputedStyle(form).getPropertyValue("--n") || 36, rang3 = 3 * $(".page").clientWidth / n;
     form.style.minHeight = ""; form.style.minHeight = Math.ceil((form.offsetHeight - 1) / rang3) * rang3 + "px";
   };
-  new ResizeObserver(ajuste).observe($(".champs")); addEventListener("resize", ajuste); document.fonts?.ready.then(ajuste);
+  { const vu = new ResizeObserver(ajuste); for (const c of $$(".champs")) vu.observe(c); } addEventListener("resize", ajuste); document.fonts?.ready.then(ajuste);
 
-  /* Lui écrire : le message s'écrit pendant qu'on remplit, rien n'est envoyé ni gardé par la page */
-  const apercu = $("#apercu"), etat = $("#etat"), wa = $("#b-wa"), mail = $("#b-mail");
-  const de = q => {   // « d'un voisin », « du voisin », « de Paul »
-    q = q.replace(/[.,;\s]+$/, "").replace(/^(une?|le|la|les|mon|ma|mes|notre|nos|votre)\s/i, m => m.toLowerCase());
-    return /^le\s/.test(q) ? "du " + q.slice(3) : /^les\s/.test(q) ? "des " + q.slice(4) : (/^([aeiouàâäéèêëîïôöûü]|y[^aeiou])/i.test(q) ? "d’" : "de ") + q;
-  };
-  const message = () => {
-    const v = n => (form.elements[n].value || "").trim(), lieu = v("lieu"), projet = v("projet"), qui = [v("prenom"), v("contact")].filter(Boolean).join(", ");
-    return `Bonjour, ${v("part") ? `je viens de la part ${de(v("part"))}. Je` : "je"} voudrais refaire ${v("piece")}${lieu ? ` (${lieu})` : ""}.` + (projet ? `\n${projet}` : "") + (qui ? `\n${qui}` : "");
-  };
-  function ecrit() {
-    const m = message(); apercu.textContent = m; etat.textContent = ""; ajuste();
-    wa.href = `https://wa.me/${numero}?text=${encodeURIComponent(m)}`;
-    mail.href = `mailto:${E.email}?subject=${encodeURIComponent("Demande de devis")}&body=${encodeURIComponent(m)}`;
-  }
-  form.addEventListener("input", ecrit);
-
-  /* Envoi vers la feuille Google : une ligne par demande, et le même numéro de demande si on réessaie */
-  const contact = form.elements.contact, erreur = $("#err-contact"), envoi = $("#b-envoi"), titreForm = $("#t-devis"), intro = $("#intro"), avant = [titreForm.textContent, intro.innerHTML]; let id;
-  contact.addEventListener("input", () => { contact.removeAttribute("aria-invalid"); erreur.hidden = true; });
+  /* La demande part dans la feuille Google : une ligne par demande, et le même identifiant si on réessaie */
+  const etat = $("#etat"), numero = form.elements.numero, erreur = $("#err-numero"), envoi = $("#b-envoi"), titreForm = $("#t-devis"), intro = $("#intro"), avant = [titreForm.textContent, intro.innerHTML, envoi.textContent];
+  const v = n => form.elements[n].value.trim(), dit = t => { etat.textContent = t; ajuste(); }; let id;
   const montrePanneau = () => { ajuste(); devis.scrollIntoView({block: "start", behavior: doux ? "smooth" : "instant"}); titreForm.focus({preventScroll: true}); };
+  form.addEventListener("input", () => { if (etat.textContent) dit(""); });
+  numero.addEventListener("input", () => { numero.removeAttribute("aria-invalid"); erreur.hidden = true; });
   form.addEventListener("submit", async e => {
-    e.preventDefault(); if (!feuille) return wa.focus();
-    const v = n => form.elements[n].value.trim(), c = v("contact");
-    if (!/^\S+@\S+\.\S{2,}$/.test(c) && c.replace(/\D/g, "").length < 8) { erreur.hidden = false; contact.setAttribute("aria-invalid", "true"); ajuste(); return contact.focus(); }
-    if (feuille === "maquette") return etat.textContent = "Dans cette maquette, rien ne part. Sur le site en ligne, la demande arrive dans la feuille Google.";
-    const demande = {id: id ||= crypto.randomUUID?.() || String(Math.random()).slice(2), duree: Math.round(performance.now()), site: v("site"), piece: form.querySelector("[name=piece]:checked").parentNode.textContent.trim(),
-      lieu: v("lieu"), projet: v("projet"), part: v("part"), prenom: v("prenom"), contact: c};
-    envoi.disabled = true; envoi.textContent = "Envoi…"; etat.textContent = ""; let ok = false;
-    try { const r = await fetch(feuille, {method: "POST", body: JSON.stringify(demande), signal: AbortSignal.timeout?.(25000)}); ok = (await r.json()).ok === true; } catch {}
-    envoi.disabled = false; envoi.textContent = "Envoyer ma demande";
-    if (!ok) { $("#b-copie").hidden = false; ajuste(); return etat.textContent = "L’envoi n’a pas marché. Réessayez dans un instant, ou copiez votre message et envoyez-le à la personne qui vous a parlé de lui."; }
-    id = null; form.dataset.etat = "envoye"; titreForm.textContent = "C’est envoyé."; intro.textContent = `Votre demande est bien arrivée, avec de quoi vous joindre\u00a0: ${c.replace(/ /g, "\u00a0")}.`; montrePanneau();
+    e.preventDefault();
+    if (v("numero").replace(/\D/g, "").length < 8) { erreur.hidden = false; numero.setAttribute("aria-invalid", "true"); ajuste(); return numero.focus(); }
+    if (!/^https?:/.test(E.demandes)) return dit(E.demandes ? "Dans cette maquette, rien ne part. Sur le site en ligne, la demande arrive dans la feuille Google." : "Le formulaire n’est pas encore en service.");
+    const demande = {id: id ||= crypto.randomUUID?.() || String(Math.random()).slice(2), duree: Math.round(performance.now()), ...Object.fromEntries(["site", "piece", "ville", "projet", "part", "prenom", "numero"].map(n => [n, v(n)]))};
+    envoi.disabled = true; envoi.textContent = "Envoi…"; dit(""); let ok = false;
+    try { const r = await fetch(E.demandes, {method: "POST", body: JSON.stringify(demande), signal: AbortSignal.timeout?.(25000)}); ok = (await r.json()).ok === true; } catch {}
+    envoi.disabled = false; envoi.textContent = avant[2];
+    if (!ok) return dit(`L’envoi n’a pas marché. Réessayez dans un instant${E.telephone ? `, ou appelez le ${E.telephone}` : ""}.`);
+    id = null; form.dataset.etat = "envoye"; titreForm.textContent = "C’est envoyé.";
+    intro.textContent = `Merci${demande.prenom ? " " + majuscule(demande.prenom) : ""}, votre demande est bien arrivée. Vous serez recontacté au ${demande.numero.replace(/ /g, "\u00a0")}.`; montrePanneau();
   });
-  $("#b-autre").addEventListener("click", () => { delete form.dataset.etat; titreForm.textContent = avant[0]; intro.innerHTML = avant[1]; form.elements.projet.value = ""; $("#b-copie").hidden = true; ecrit(); montrePanneau(); });
-  $("#b-copie").addEventListener("click", async () => {
-    if (await copie(message())) etat.textContent = "Message copié. Collez-le où vous voulez.";
-    else { getSelection().selectAllChildren(apercu); etat.textContent = "Le message est sélectionné\u00a0: copiez-le avec votre clavier ou un appui long."; }
-  });
-  ecrit(); addEventListener("pageshow", () => { ecrit(); relit(); });
+  $("#b-autre").addEventListener("click", () => { delete form.dataset.etat; titreForm.textContent = avant[0]; intro.innerHTML = avant[1]; form.elements.projet.value = ""; montrePanneau(); });
+  addEventListener("pageshow", relit);
   addEventListener("hashchange", depuisAdresse); depuisAdresse();
 }
 </script>
